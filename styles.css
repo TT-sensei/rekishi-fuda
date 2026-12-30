@@ -46,7 +46,7 @@ body {
   background-color: #2c1a10;
   background-image:
     radial-gradient(ellipse at 50% 48%, rgba(20, 10, 4, 0.06) 28%, rgba(18, 9, 4, 0.52) 100%),
-    url('assets/bg_table.png'),
+    url('assets/bg_table.webp'),
     radial-gradient(ellipse at 50% 45%, #5a3920 0%, #24140b 100%);
   background-position: center center, center center, center center;
   background-size: 100% 100%, cover, 100% 100%;
@@ -70,7 +70,7 @@ body {
   background-color: #2c1a10;
   background-image:
     radial-gradient(ellipse at 50% 48%, rgba(20, 10, 4, 0.06) 28%, rgba(18, 9, 4, 0.52) 100%),
-    url('assets/bg_table.png'),
+    url('assets/bg_table.webp'),
     radial-gradient(ellipse at 50% 45%, #5a3920 0%, #24140b 100%);
   background-position: center center, center center, center center;
   background-size: 100% 100%, cover, 100% 100%;

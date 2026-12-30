@@ -824,7 +824,7 @@ export class AppView {
             <div class="deck-and-discards">
               <div class="deck-pile-static">
                 <div class="deck-stack">
-                  <img src="assets/card_back.png" alt="山札" />
+                  <img src="assets/card_back.webp" alt="山札" />
                 </div>
                 <div class="deck-label">
                   <strong>山札</strong>
@@ -1398,7 +1398,7 @@ export class AppView {
         <div class="parchment-stage ${isConnectionScroll ? 'is-special-combo is-connection-burst' : ''} ${
           isGrandConnection ? 'is-grand-connection' : ''
         } ${isFinalScroll ? 'is-final-scroll-stage' : ''} ${isMatchComplete ? 'is-match-complete-stage' : ''}">
-          <img class="parchment-bg" src="assets/parchment_scroll.png" alt="" aria-hidden="true" />
+          <img class="parchment-bg" src="assets/parchment_scroll.webp" alt="" aria-hidden="true" />
           ${
             showWafuuFx
               ? `
@@ -1491,7 +1491,7 @@ export class AppView {
       <div class="scroll-overlay is-round-summary-overlay ${rs.isNextFinalRound ? 'is-grand-overlay is-final-next-overlay' : 'is-connection-overlay'}">
         <div class="scroll-fx-layer" aria-hidden="true"></div>
         <div class="parchment-stage is-round-summary-stage ${rs.isNextFinalRound ? 'is-final-scroll-stage is-grand-connection' : 'is-connection-burst'}">
-          <img class="parchment-bg" src="assets/parchment_scroll.png" alt="" aria-hidden="true" />
+          <img class="parchment-bg" src="assets/parchment_scroll.webp" alt="" aria-hidden="true" />
           <div class="washi-fiber-overlay" aria-hidden="true"></div>
           <div class="parchment-gold-shimmer" aria-hidden="true"></div>
           <div class="parchment-sheen-sweep" aria-hidden="true"></div>
