@@ -202,7 +202,7 @@
       era: "ancient",
       curriculumTier: "extension",
       linkedIds: ["rel_daisenkofun", "rel_haniwa", "rel_magatama", "rel_tekken", "fig_wakatakeru", "fig_himiko"],
-      imagePath: "assets/cards/fig_nintoku.png",
+      imagePath: "assets/fig_nintoku.png",
       learningAxis: "大仙古墳・前方後円墳・ヤマト王権",
       description: "古墳時代の大王（天皇）として伝えられ、大阪府堺市の巨大な前方後円墳「大仙古墳（仁徳天皇陵古墳）」の被葬者とされる人物。"
     },
@@ -214,7 +214,7 @@
       era: "ancient",
       curriculumTier: "extension",
       linkedIds: ["rel_tekken", "rel_daisenkofun", "rel_haniwa", "rel_kinin", "fig_nintoku", "fig_himiko"],
-      imagePath: "assets/cards/fig_wakatakeru.png",
+      imagePath: "assets/fig_wakatakeru.png",
       learningAxis: "稲荷山古墳・鉄剣・大和政権",
       description: "埼玉県・稲荷山古墳や熊本県・江田船山古墳から出土した鉄剣・鉄刀に名が刻まれた5世紀の大王（雄略天皇とされる）。大和政権の広がりを示す。"
     },
@@ -227,7 +227,7 @@
       era: "nara_heian",
       curriculumTier: "extension",
       linkedIds: ["rel_kentoshi", "rel_tenman", "rel_heiankyo", "rel_kanamoji", "fig_michinaga", "fig_murasaki"],
-      imagePath: "assets/cards/fig_michizane.png",
+      imagePath: "assets/fig_michizane.png",
       learningAxis: "遣唐使の停止・天神信仰・国風文化",
       description: "すぐれた学者・政治家として宇多天皇に重用され、894年に遣唐使の停止を提案。のちに大宰府へ左遷されたが、現在は「学問の神様」として親しまれる。"
     },
@@ -239,7 +239,7 @@
       era: "nara_heian",
       curriculumTier: "extension",
       linkedIds: ["rel_yoshiie_war", "rel_bushi_rise", "rel_heiankyo", "rel_samuraidokoro", "fig_kiyomori", "fig_yoritomo"],
-      imagePath: "assets/cards/fig_yoshiie.png",
+      imagePath: "assets/fig_yoshiie.png",
       learningAxis: "前九年の役・後三年の役・武士の成長",
       description: "「八幡太郎」と呼ばれ、東北地方の前九年・後三年の役で活躍した源氏の棟梁。東国の武士たちと強い結びつきを築き、武士の台頭を象徴した。"
     },
@@ -252,7 +252,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "extension",
       linkedIds: ["rel_jokyu", "rel_kamakurabakufu", "rel_gokenin", "rel_shugojito", "fig_yoritomo", "fig_tokimune"],
-      imagePath: "assets/cards/fig_masako.png",
+      imagePath: "assets/fig_masako.png",
       learningAxis: "承久の乱・尼将軍・御家人",
       description: "源頼朝の妻であり、夫の死後は「尼将軍」と呼ばれて幕府を支えた女性。承久の乱では御家人たちに頼朝の恩を説く名演説で団結を導いた。"
     },
@@ -264,7 +264,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "extension",
       linkedIds: ["rel_kongorikishi", "rel_todaiji", "rel_daibutsu", "rel_kamakurabakufu", "fig_shomu", "fig_yoritomo"],
-      imagePath: "assets/cards/fig_unkei.png",
+      imagePath: "assets/fig_unkei.png",
       learningAxis: "金剛力士像・東大寺南大門・鎌倉彫刻",
       description: "鎌倉時代を代表する仏師。快慶らとともに東大寺南大門の力強く写実的な「金剛力士像」を彫り上げ、武士の時代らしい鎌倉文化を象徴した。"
     },
@@ -276,7 +276,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "extension",
       linkedIds: ["rel_jodoshinshu", "rel_kamakurabakufu", "rel_nichirenshu", "rel_kairitsu", "fig_nichiren"],
-      imagePath: "assets/cards/fig_shinran.png",
+      imagePath: "assets/fig_shinran.png",
       learningAxis: "浄土真宗・浄土思想・鎌倉仏教",
       description: "師・法然の教えをさらに深め、悪人こそ阿弥陀仏に救われるという「悪人正機」を説いた僧。民衆に広く受け入れられた浄土真宗の開祖。"
     },
@@ -288,7 +288,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "extension",
       linkedIds: ["rel_nichirenshu", "rel_jodoshinshu", "rel_genko", "rel_kamakurabakufu", "fig_shinran", "fig_tokimune"],
-      imagePath: "assets/cards/fig_nichiren.png",
+      imagePath: "assets/fig_nichiren.png",
       learningAxis: "日蓮宗・法華経・立正安国論",
       description: "「南無妙法蓮華経」の題目を唱えることで救われると説き、日蓮宗を開いた僧。『立正安国論』を幕府に差し出し、国難への備えを訴えた。"
     },
@@ -300,7 +300,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "extension",
       linkedIds: ["rel_muromachibakufu", "rel_kamakurabakufu", "rel_shugojito", "rel_onin", "fig_yoshimitsu", "fig_yoshimasa"],
-      imagePath: "assets/cards/fig_takauji.png",
+      imagePath: "assets/fig_takauji.png",
       learningAxis: "室町幕府・南北朝時代",
       description: "鎌倉幕府の滅亡と建武の新政ののち、京都に室町幕府を開いた初代将軍。ここから約240年続く室町時代の歴史が始まった。"
     },
@@ -312,7 +312,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "extension",
       linkedIds: ["rel_noh", "rel_kitayama", "rel_kinkaku", "rel_muromachibakufu", "fig_yoshimitsu", "fig_yoshimasa"],
-      imagePath: "assets/cards/fig_zeami.png",
+      imagePath: "assets/fig_zeami.png",
       learningAxis: "能・風姿花伝・観阿弥",
       description: "父・観阿弥とともに足利義満の保護を受けて「能」を芸術として大成した室町時代の演劇家。芸の奥義をまとめた『風姿花伝』を著した。"
     },
@@ -325,7 +325,7 @@
       era: "sengoku_edo",
       curriculumTier: "extension",
       linkedIds: ["rel_honnoji", "rel_azuchijo", "rel_teppo", "rel_osakajo", "fig_nobunaga", "fig_hideyoshi"],
-      imagePath: "assets/cards/fig_mitsuhide.png",
+      imagePath: "assets/fig_mitsuhide.png",
       learningAxis: "本能寺の変・織田信長",
       description: "織田信長の重臣として活躍したが、1582年に「本能寺の変」を起こして信長を討った武将。直後の山崎の戦いで豊臣秀吉に敗れた。"
     },
@@ -337,7 +337,7 @@
       era: "sengoku_edo",
       curriculumTier: "extension",
       linkedIds: ["rel_kyoho", "rel_meyasubako", "rel_edobakufu", "rel_rangaku", "fig_ieyasu", "fig_tanuma", "fig_sadanobu"],
-      imagePath: "assets/cards/fig_yoshimune.png",
+      imagePath: "assets/fig_yoshimune.png",
       learningAxis: "享保の改革・目安箱・公事方御定書",
       description: "江戸幕府8代将軍。「享保の改革」で幕府財政を立て直し、庶民の声を聞く「目安箱」の設置や、蘭学発展につながる洋書輸入の緩和を行った。"
     },
@@ -349,7 +349,7 @@
       era: "sengoku_edo",
       curriculumTier: "extension",
       linkedIds: ["rel_kabunakama", "rel_edobakufu", "rel_rangaku", "rel_kansei", "fig_yoshimune", "fig_sadanobu", "fig_genpaku"],
-      imagePath: "assets/cards/fig_tanuma.png",
+      imagePath: "assets/fig_tanuma.png",
       learningAxis: "商業政策・株仲間",
       description: "米中心の財政から商業を重視する政策へ転換した老中。商人の組合「株仲間」を公認して税収を増やし、長崎貿易の拡大や蝦夷地調査も進めた。"
     },
@@ -361,7 +361,7 @@
       era: "sengoku_edo",
       curriculumTier: "extension",
       linkedIds: ["rel_kansei", "rel_kyoho", "rel_edobakufu", "rel_kabunakama", "fig_yoshimune", "fig_tanuma"],
-      imagePath: "assets/cards/fig_sadanobu.png",
+      imagePath: "assets/fig_sadanobu.png",
       learningAxis: "寛政の改革・寛政異学の禁",
       description: "徳川吉宗の孫にあたる老中。飢饉や物価高に対処するため「寛政の改革」を進め、飢饉に備える囲米や武士の借金を救う棄捐令を出した。"
     },
@@ -373,7 +373,7 @@
       era: "sengoku_edo",
       curriculumTier: "extension",
       linkedIds: ["rel_okunohosomichi", "rel_haiku", "rel_tabigasa", "rel_edobakufu", "fig_chikamatsu", "fig_hiroshige", "fig_hokusai"],
-      imagePath: "assets/cards/fig_basho.png",
+      imagePath: "assets/fig_basho.png",
       learningAxis: "奥の細道・俳諧・元禄文化",
       description: "元禄文化を代表する俳人。旅笠をかぶって東北・北陸を巡った紀行文『奥の細道』を著し、俳諧・俳句の芸術性を大きく高めた。"
     },
@@ -385,7 +385,7 @@
       era: "sengoku_edo",
       curriculumTier: "extension",
       linkedIds: ["rel_fugaku", "rel_ukiyoe", "rel_tokaido53", "rel_edobakufu", "fig_hiroshige", "fig_basho"],
-      imagePath: "assets/cards/fig_hokusai.png",
+      imagePath: "assets/fig_hokusai.png",
       learningAxis: "富嶽三十六景・浮世絵",
       description: "90歳近くまで描き続けた江戸の浮世絵師。大胆な構図と鮮やかな青（ベロ藍）で描いた『富嶽三十六景』は、世界中の芸術家にも影響を与えた。"
     },
@@ -398,7 +398,7 @@
       era: "meiji",
       curriculumTier: "extension",
       linkedIds: ["rel_saccho", "rel_taisei", "rel_kameyama", "rel_kaikoku", "fig_saigo", "fig_kido", "fig_katsu", "fig_perry"],
-      imagePath: "assets/cards/fig_ryoma.png",
+      imagePath: "assets/fig_ryoma.png",
       learningAxis: "薩長同盟・大政奉還・亀山社中",
       description: "亀山社中（のちの海援隊）を率いて海運や貿易を行い、対立していた薩摩藩と長州藩の薩長同盟を仲介。大政奉還など新しい国づくりを構想した。"
     },
@@ -410,7 +410,7 @@
       era: "meiji",
       curriculumTier: "extension",
       linkedIds: ["rel_daiichi_bank", "rel_shokusan", "rel_bunmei", "rel_iwakura", "fig_okubo", "fig_fukuzawa"],
-      imagePath: "assets/cards/fig_shibusawa.png",
+      imagePath: "assets/fig_shibusawa.png",
       learningAxis: "第一国立銀行・近代産業・日本資本主義の父",
       description: "日本初の銀行「第一国立銀行」をはじめ生涯に約500もの企業や学校の設立に関わり、日本の近代産業と経済の土台を築いた実業家。"
     }
@@ -425,7 +425,7 @@
       era: "ancient",
       category: "tool",
       linkedIds: ["fig_himiko", "fig_wakatakeru"],
-      imagePath: "assets/cards/rel_kinin.png",
+      imagePath: "assets/rel_kinin.png",
       learningAxis: "中国との外交・漢委奴国王の金印",
       description: "福岡県志賀島で発見された「漢委奴国王」の金印は後漢から奴国の王へ贈られたもの。卑弥呼も後に魏から「親魏倭王」の金印を贈られたと伝わる。"
     },
@@ -437,7 +437,7 @@
       era: "ancient",
       category: "heritage",
       linkedIds: ["fig_nintoku", "fig_wakatakeru"],
-      imagePath: "assets/cards/rel_daisenkofun.png",
+      imagePath: "assets/rel_daisenkofun.png",
       learningAxis: "古墳時代・日本最大の前方後円墳",
       description: "大阪府堺市にある全長約486mの巨大な前方後円墳。仁徳天皇陵古墳として伝わり、百舌鳥・古市古墳群の一つとして世界遺産に登録されている。"
     },
@@ -449,7 +449,7 @@
       era: "ancient",
       category: "tool",
       linkedIds: ["fig_nintoku", "fig_wakatakeru"],
-      imagePath: "assets/cards/rel_haniwa.png",
+      imagePath: "assets/rel_haniwa.png",
       learningAxis: "古墳文化・当時の暮らしを伝える素焼き像",
       description: "古墳のまわりに並べられた素焼きの土器や人形。武人・馬・家・農民などの姿から、古墳時代の暮らしや服装を知る重要な手がかりになる。"
     },
@@ -461,7 +461,7 @@
       era: "ancient",
       category: "tool",
       linkedIds: ["fig_wakatakeru", "fig_nintoku"],
-      imagePath: "assets/cards/rel_tekken.png",
+      imagePath: "assets/rel_tekken.png",
       learningAxis: "ワカタケル大王・大和政権の広がり",
       description: "埼玉県の稲荷山古墳から出土した鉄剣。金象嵌の115文字に「ワカタケル大王」の名が刻まれ、大和政権の力が関東まで及んでいた証拠となった。"
     },
@@ -473,7 +473,7 @@
       era: "ancient",
       category: "event",
       linkedIds: ["fig_nakanooe"],
-      imagePath: "assets/cards/rel_jinshin.png",
+      imagePath: "assets/rel_jinshin.png",
       learningAxis: "672年・古代最大の内乱",
       description: "天智天皇（中大兄皇子）の死後、跡継ぎをめぐって大海人皇子（天武天皇）と大友皇子が争った内乱。これを機に天皇中心の律令国家が整った。"
     },
@@ -486,7 +486,7 @@
       era: "nara_heian",
       category: "politics",
       linkedIds: ["fig_kamatari", "fig_nakanooe"],
-      imagePath: "assets/cards/rel_taihoritsuryo.png",
+      imagePath: "assets/rel_taihoritsuryo.png",
       learningAxis: "701年・律令国家の完成",
       description: "中臣鎌足の子・藤原不比等らが701年に完成させた本格的な法典。刑罰の「律」と政治のきまりの「令」により、律令政治が確立した。"
     },
@@ -498,7 +498,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_shomu", "fig_gyoki", "fig_ganjin"],
-      imagePath: "assets/cards/rel_heijokyo.png",
+      imagePath: "assets/rel_heijokyo.png",
       learningAxis: "710年遷都・奈良時代の都",
       description: "710年に唐の長安を手本に造られた奈良の都。朱雀大路や大極殿を中心に整然と区画され、東大寺や唐招提寺など天平文化が花開いた。"
     },
@@ -510,7 +510,7 @@
       era: "nara_heian",
       category: "work",
       linkedIds: ["fig_norinaga", "fig_shomu"],
-      imagePath: "assets/cards/rel_kojiki.png",
+      imagePath: "assets/rel_kojiki.png",
       learningAxis: "712年・日本最古の歴史書（奈良→江戸国学）",
       description: "712年に完成した現存する日本最古の歴史書。日本の神話や古代の伝承を記し、のちに江戸時代の本居宣長が『古事記伝』で徹底研究した。"
     },
@@ -522,7 +522,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_michinaga", "fig_michizane", "fig_yoshiie"],
-      imagePath: "assets/cards/rel_heiankyo.png",
+      imagePath: "assets/rel_heiankyo.png",
       learningAxis: "794年遷都・千年続く京都の礎",
       description: "794年に桓武天皇が開いた都（現在の京都市）。長く日本の中心となり、平安貴族の政治と華やかな国風文化の舞台となった。"
     },
@@ -534,7 +534,7 @@
       era: "nara_heian",
       category: "diplomacy",
       linkedIds: ["fig_michizane", "fig_ganjin"],
-      imagePath: "assets/cards/rel_kentoshi.png",
+      imagePath: "assets/rel_kentoshi.png",
       learningAxis: "894年停止・国風文化への転換点",
       description: "唐の進んだ文化を学ぶため派遣された使節。894年に菅原道真の提案で停止されたことが、日本独自の「国風文化」が育つ大きなきっかけになった。"
     },
@@ -546,7 +546,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_michizane"],
-      imagePath: "assets/cards/rel_tenman.png",
+      imagePath: "assets/rel_tenman.png",
       learningAxis: "菅原道真をまつる学問の社",
       description: "大宰府へ左遷された菅原道真をまつる神社。道真の優れた漢詩や学識にちなみ、今も「学問の神様」として多くの人々が訪れる。"
     },
@@ -558,7 +558,7 @@
       era: "nara_heian",
       category: "event",
       linkedIds: ["fig_yoshiie", "fig_kiyomori"],
-      imagePath: "assets/cards/rel_yoshiie_war.png",
+      imagePath: "assets/rel_yoshiie_war.png",
       learningAxis: "東北の戦乱と源氏の成長",
       description: "11世紀後半に東北地方で起きた二つの大きな戦い。源義家が東国の武士たちを率いて活躍し、源氏が武家の棟梁として信頼を集めた。"
     },
@@ -570,7 +570,7 @@
       era: "nara_heian",
       category: "event",
       linkedIds: ["fig_yoshiie", "fig_kiyomori", "fig_yoritomo", "fig_yoshitsune"],
-      imagePath: "assets/cards/rel_bushi_rise.png",
+      imagePath: "assets/rel_bushi_rise.png",
       learningAxis: "貴族の世から武士の世へ",
       description: "地方の土地を守るため武装した人々が武士団を結成。源義家の活躍を経て力を蓄え、平清盛や源頼朝の時代には政治の主役へと躍り出た。"
     },
@@ -582,7 +582,7 @@
       era: "nara_heian",
       category: "diplomacy",
       linkedIds: ["fig_kiyomori"],
-      imagePath: "assets/cards/rel_itsukushima.png",
+      imagePath: "assets/rel_itsukushima.png",
       learningAxis: "瀬戸内海航路と宋との貿易",
       description: "平清盛が厚く信仰し、寝殿造の様式で海上に造営した社殿。瀬戸内海の航路を整備し、中国の宋との日宋貿易で莫大な富を築いた。"
     },
@@ -594,7 +594,7 @@
       era: "nara_heian",
       category: "event",
       linkedIds: ["fig_yoshitsune", "fig_yoritomo", "fig_kiyomori"],
-      imagePath: "assets/cards/rel_genpei.png",
+      imagePath: "assets/rel_genpei.png",
       learningAxis: "1185年・平氏滅亡と鎌倉幕府への道",
       description: "源氏と平氏が激突した大合戦。源義経の活躍により1185年の壇ノ浦の戦いで平氏が滅び、源頼朝による鎌倉幕府の時代が本格化した。"
     },
@@ -606,7 +606,7 @@
       era: "nara_heian",
       category: "work",
       linkedIds: ["fig_yoshitsune"],
-      imagePath: "assets/cards/rel_benkei.png",
+      imagePath: "assets/rel_benkei.png",
       learningAxis: "源義経の忠臣と伝承文学",
       description: "京都の五条大橋で源義経と出会い、一ノ谷の戦いなど生涯忠義を尽くしたと語り継がれる僧兵・弁慶。能や歌舞伎など日本文化の定番となった。"
     },
@@ -619,7 +619,7 @@
       era: "kamakura_muromachi",
       category: "event",
       linkedIds: ["fig_masako", "fig_yoritomo"],
-      imagePath: "assets/cards/rel_jokyu.png",
+      imagePath: "assets/rel_jokyu.png",
       learningAxis: "1221年・朝廷に対する幕府の優位確立",
       description: "後鳥羽上皇が鎌倉幕府を倒そうと挙兵した戦い。北条政子の演説で団結した御家人たちが圧勝し、幕府は京都に六波羅探題を置いて支配を固めた。"
     },
@@ -631,7 +631,7 @@
       era: "kamakura_muromachi",
       category: "heritage",
       linkedIds: ["fig_unkei", "fig_shomu"],
-      imagePath: "assets/cards/rel_kongorikishi.png",
+      imagePath: "assets/rel_kongorikishi.png",
       learningAxis: "鎌倉文化の象徴・力強い写実彫刻",
       description: "戦乱で焼失した東大寺の再建に際し、運慶・快慶らがわずか約2か月で彫り上げた巨大な木造像。筋肉の躍動感が鎌倉文化の特色をよく表す。"
     },
@@ -643,7 +643,7 @@
       era: "kamakura_muromachi",
       category: "thought",
       linkedIds: ["fig_shinran", "fig_nichiren"],
-      imagePath: "assets/cards/rel_jodoshinshu.png",
+      imagePath: "assets/rel_jodoshinshu.png",
       learningAxis: "武士や民衆に広がった新しい仏教",
       description: "親鸞が開いた浄土真宗をはじめ、難しい修行ではなく「念仏」や「題目」で誰もが救われると説き、武士や庶民に広く浸透した鎌倉仏教。"
     },
@@ -655,7 +655,7 @@
       era: "kamakura_muromachi",
       category: "thought",
       linkedIds: ["fig_nichiren", "fig_shinran"],
-      imagePath: "assets/cards/rel_nichirenshu.png",
+      imagePath: "assets/rel_nichirenshu.png",
       learningAxis: "法華経の教えと立正安国論",
       description: "日蓮が『法華経』を重んじ、正しい仏教を広めることで国が安定すると説いた『立正安国論』と日蓮宗の教え。元寇の不安の中で多くの信徒を集めた。"
     },
@@ -667,7 +667,7 @@
       era: "kamakura_muromachi",
       category: "politics",
       linkedIds: ["fig_takauji", "fig_yoshimitsu", "fig_yoshimasa", "fig_zeami"],
-      imagePath: "assets/cards/rel_muromachibakufu.png",
+      imagePath: "assets/rel_muromachibakufu.png",
       learningAxis: "京都に置かれた武家政権",
       description: "足利尊氏が開き、3代・義満が全盛期を築いた京都の武家政権。公家文化と武家文化が混ざり合い、豊かな室町文化が花開いた。"
     },
@@ -679,7 +679,7 @@
       era: "kamakura_muromachi",
       category: "heritage",
       linkedIds: ["fig_yoshimasa", "fig_sesshu"],
-      imagePath: "assets/cards/rel_ginkaku.png",
+      imagePath: "assets/rel_ginkaku.png",
       learningAxis: "わび・さびと現代の和室のルーツ",
       description: "足利義政が京都・東山に建てた慈照寺銀閣と、簡素で落ち着いた美を尊ぶ東山文化。畳・ふすま・床の間などの書院造は今の和室につながっている。"
     },
@@ -691,7 +691,7 @@
       era: "kamakura_muromachi",
       category: "event",
       linkedIds: ["fig_yoshimasa", "fig_takauji"],
-      imagePath: "assets/cards/rel_onin.png",
+      imagePath: "assets/rel_onin.png",
       learningAxis: "1467年・戦国時代への幕開け",
       description: "足利義政の跡継ぎ争いなどから京都を中心に11年間続いた大乱。室町幕府の力が衰え、下克上の戦国時代へと移り変わる転換点となった。"
     },
@@ -703,7 +703,7 @@
       era: "kamakura_muromachi",
       category: "work",
       linkedIds: ["fig_zeami", "fig_yoshimitsu", "fig_yoshimasa"],
-      imagePath: "assets/cards/rel_noh.png",
+      imagePath: "assets/rel_noh.png",
       learningAxis: "室町時代に大成された伝統芸能",
       description: "観阿弥・世阿弥の親子が足利義満の保護のもと大成した仮面劇「能」と、世阿弥の芸道論『風姿花伝』。ユネスコ無形文化遺産にも登録されている。"
     },
@@ -716,7 +716,7 @@
       era: "sengoku_edo",
       category: "diplomacy",
       linkedIds: ["fig_xavier", "fig_nobunaga"],
-      imagePath: "assets/cards/rel_nanban.png",
+      imagePath: "assets/rel_nanban.png",
       learningAxis: "16世紀・ヨーロッパとの初めての交流",
       description: "ポルトガルやスペインとの南蛮貿易とともに、フランシスコ・ザビエルが伝えたキリスト教。活版印刷や世界地図など西洋の文化も伝わった。"
     },
@@ -728,7 +728,7 @@
       era: "sengoku_edo",
       category: "event",
       linkedIds: ["fig_mitsuhide", "fig_nobunaga", "fig_hideyoshi"],
-      imagePath: "assets/cards/rel_honnoji.png",
+      imagePath: "assets/rel_honnoji.png",
       learningAxis: "1582年・天下統一の行方を変えた事件",
       description: "1582年、明智光秀が京都の本能寺に滞在中の織田信長を急襲した歴史的大事件。直後に中国大返しで駆けつけた豊臣秀吉が光秀を破った。"
     },
@@ -740,7 +740,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_chikamatsu", "fig_basho"],
-      imagePath: "assets/cards/rel_joruri.png",
+      imagePath: "assets/rel_joruri.png",
       learningAxis: "元禄文化・町人を楽しませた舞台芸術",
       description: "三味線と語りに合わせて人形を操る人形浄瑠璃や歌舞伎。近松門左衛門の『曽根崎心中』などの名作が、大坂や江戸の町人に大流行した。"
     },
@@ -752,7 +752,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_yoshimune", "fig_sadanobu", "fig_ieyasu"],
-      imagePath: "assets/cards/rel_kyoho.png",
+      imagePath: "assets/rel_kyoho.png",
       learningAxis: "江戸時代三大改革の幕開け",
       description: "8代将軍・徳川吉宗が行った財政再建策。新田開発・倹約令・公事方御定書の制定などを進め、のちの寛政・天保の改革の手本となった。"
     },
@@ -764,7 +764,7 @@
       era: "sengoku_edo",
       category: "tool",
       linkedIds: ["fig_yoshimune"],
-      imagePath: "assets/cards/rel_meyasubako.png",
+      imagePath: "assets/rel_meyasubako.png",
       learningAxis: "庶民の声を政治に生かす投書箱",
       description: "徳川吉宗が江戸の評定所前に設けた意見箱。町人らの提案から、貧しい人々を無料で治療する「小石川養生所」や町火消しが誕生した。"
     },
@@ -776,7 +776,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_tanuma", "fig_yoshimune", "fig_sadanobu"],
-      imagePath: "assets/cards/rel_kabunakama.png",
+      imagePath: "assets/rel_kabunakama.png",
       learningAxis: "商人の力を生かした江戸の経済改革",
       description: "老中・田沼意次が商工業者の同業組合「株仲間」を公認し、営業税を納めさせた商業重視の政策。江戸の貨幣経済が大きく発展した。"
     },
@@ -788,7 +788,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_sadanobu", "fig_tanuma", "fig_yoshimune"],
-      imagePath: "assets/cards/rel_kansei.png",
+      imagePath: "assets/rel_kansei.png",
       learningAxis: "田沼時代の反動・倹約と飢饉対策",
       description: "松平定信が享保の改革を手本に進めた改革。飢饉に備える囲米や寛政異学の禁、武士の借金を救う棄捐令などを実施した。"
     },
@@ -800,7 +800,7 @@
       era: "sengoku_edo",
       category: "thought",
       linkedIds: ["fig_norinaga", "fig_murasaki"],
-      imagePath: "assets/cards/rel_kokugaku.png",
+      imagePath: "assets/rel_kokugaku.png",
       learningAxis: "日本古来の心を探る江戸の学問",
       description: "本居宣長が大成した「国学」と、35年かけて著した大著『古事記伝』。中国の儒学にとらわれず、日本古典のありのままの心を読み解いた。"
     },
@@ -812,7 +812,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_hiroshige", "fig_hokusai", "fig_chikamatsu"],
-      imagePath: "assets/cards/rel_ukiyoe.png",
+      imagePath: "assets/rel_ukiyoe.png",
       learningAxis: "江戸の町人文化・木版画アート",
       description: "絵師・彫師・摺師の分業で生まれた色鮮やかな木版画。葛飾北斎や歌川広重の風景画は江戸で大流行し、西洋の印象派画家にも影響を与えた。"
     },
@@ -824,7 +824,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_hokusai", "fig_hiroshige"],
-      imagePath: "assets/cards/rel_fugaku.png",
+      imagePath: "assets/rel_fugaku.png",
       learningAxis: "化政文化・世界を魅了した富士山",
       description: "葛飾北斎が各地から見た富士山を描いた浮世絵連作。『神奈川沖浪裏』や『凱風快晴（赤富士）』は世界中で愛される傑作。"
     },
@@ -836,7 +836,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_hiroshige", "fig_hokusai", "fig_basho"],
-      imagePath: "assets/cards/rel_tokaido53.png",
+      imagePath: "assets/rel_tokaido53.png",
       learningAxis: "街道の旅情を描く浮世絵の名作",
       description: "歌川広重が江戸・日本橋から京都・三条大橋までの53の宿場を描いた風景画シリーズ。江戸時代の人々の旅への憧れをかき立てた。"
     },
@@ -849,7 +849,7 @@
       era: "meiji",
       category: "event",
       linkedIds: ["fig_katsu", "fig_saigo", "fig_fukuzawa"],
-      imagePath: "assets/cards/rel_muketsu.png",
+      imagePath: "assets/rel_muketsu.png",
       learningAxis: "1868年・話し合いで江戸を救う",
       description: "勝海舟と西郷隆盛の会談によって江戸城が戦いなく明け渡された歴史的出来事。勝海舟と福沢諭吉は幕末に咸臨丸で渡米した縁もある。"
     },
@@ -861,7 +861,7 @@
       era: "meiji",
       category: "politics",
       linkedIds: ["fig_kido", "fig_meiji", "fig_itagaki"],
-      imagePath: "assets/cards/rel_gokajo.png",
+      imagePath: "assets/rel_gokajo.png",
       learningAxis: "1868年・明治新政府の基本方針",
       description: "木戸孝允らが起草し、明治天皇が示した新政府の5つの基本方針。「広く会議を興し万機公論に決すべし」と新しい国づくりを宣言した。"
     },
@@ -873,7 +873,7 @@
       era: "meiji",
       category: "politics",
       linkedIds: ["fig_okubo", "fig_kido", "fig_saigo"],
-      imagePath: "assets/cards/rel_haihan.png",
+      imagePath: "assets/rel_haihan.png",
       learningAxis: "1871年・全国を中央政府が統一支配",
       description: "江戸時代から続いた藩を廃止して県を置き、政府から知事を派遣した大改革。大久保利通・木戸孝允・西郷隆盛らが協力して断行した。"
     },
@@ -885,7 +885,7 @@
       era: "meiji",
       category: "event",
       linkedIds: ["fig_saigo", "fig_okubo", "fig_kido", "fig_meiji", "fig_ryoma", "fig_togo"],
-      imagePath: "assets/cards/rel_meijiishin.png",
+      imagePath: "assets/rel_meijiishin.png",
       learningAxis: "1868年・近代日本への大転換",
       description: "王政復古の大号令から五箇条の御誓文、廃藩置県へと続いた一連の大改革。武士の身分制が終わり、近代国家・日本が誕生した。"
     },
@@ -897,7 +897,7 @@
       era: "meiji",
       category: "event",
       linkedIds: ["fig_saigo", "fig_okubo"],
-      imagePath: "assets/cards/rel_seinan.png",
+      imagePath: "assets/rel_seinan.png",
       learningAxis: "1877年・日本最後の士族反乱",
       description: "不平士族に推された西郷隆盛と、大久保利通ら明治政府軍が九州で戦った日本最大・最後の内戦。以降、言論で政治を動かす時代へ移った。"
     },
@@ -909,7 +909,7 @@
       era: "meiji",
       category: "heritage",
       linkedIds: ["fig_okubo", "fig_shibusawa"],
-      imagePath: "assets/cards/rel_shokusan.png",
+      imagePath: "assets/rel_shokusan.png",
       learningAxis: "近代産業の育成と世界遺産",
       description: "大久保利通らが中心となって進めた近代産業育成政策。渋沢栄一も設立に関わった官営模範工場「富岡製糸場」は高品質な生糸輸出を支えた。"
     },
@@ -921,7 +921,7 @@
       era: "meiji",
       category: "diplomacy",
       linkedIds: ["fig_okubo", "fig_ito", "fig_mutsu", "fig_shibusawa"],
-      imagePath: "assets/cards/rel_iwakura.png",
+      imagePath: "assets/rel_iwakura.png",
       learningAxis: "1871年・欧米の制度と産業を視察",
       description: "岩倉具視を大使、大久保利通・木戸孝允・伊藤博文らを副使として欧米を約2年視察した使節団。不平等条約の改正交渉と近代化の学びが目的だった。"
     },
@@ -933,7 +933,7 @@
       era: "meiji",
       category: "politics",
       linkedIds: ["fig_itagaki", "fig_okuma", "fig_ito"],
-      imagePath: "assets/cards/rel_minken.png",
+      imagePath: "assets/rel_minken.png",
       learningAxis: "国会開設と国民の権利を求める運動",
       description: "板垣退助の自由党や大隈重信の立憲改進党を中心に、憲法の制定と国民が選ぶ国会の開設を求めた全国的な政治運動。"
     },
@@ -945,7 +945,7 @@
       era: "meiji",
       category: "diplomacy",
       linkedIds: ["fig_mutsu", "fig_komura"],
-      imagePath: "assets/cards/rel_treaty_rev.png",
+      imagePath: "assets/rel_treaty_rev.png",
       learningAxis: "領事裁判権の撤廃と関税自主権の回復",
       description: "幕末に結んだ不平等条約を対等にする明治外交の悲願。陸奥宗光が領事裁判権を撤廃し、小村寿太郎が関税自主権を回復して達成した。"
     },
@@ -957,7 +957,7 @@
       era: "meiji",
       category: "event",
       linkedIds: ["fig_togo", "fig_komura"],
-      imagePath: "assets/cards/rel_nichiro.png",
+      imagePath: "assets/rel_nichiro.png",
       learningAxis: "1904〜1905年・東郷平八郎の連合艦隊",
       description: "満州や朝鮮半島の権益をめぐり日本とロシアが戦った戦争。東郷平八郎率いる連合艦隊が日本海海戦で勝利し、アメリカの仲介で講和へ進んだ。"
     },
@@ -969,7 +969,7 @@
       era: "meiji",
       category: "diplomacy",
       linkedIds: ["fig_komura", "fig_togo", "fig_mutsu"],
-      imagePath: "assets/cards/rel_portsmouth.png",
+      imagePath: "assets/rel_portsmouth.png",
       learningAxis: "1905年・日露戦争の講和条約",
       description: "アメリカ大統領の仲介で小村寿太郎らが結んだ日露戦争の講和条約。日本は南樺太の領有などを得て、国際社会での地位を大きく高めた。"
     },
@@ -981,7 +981,7 @@
       era: "meiji",
       category: "heritage",
       linkedIds: ["fig_shibusawa", "fig_okubo"],
-      imagePath: "assets/cards/rel_daiichi_bank.png",
+      imagePath: "assets/rel_daiichi_bank.png",
       learningAxis: "渋沢栄一・株式会社と銀行の誕生",
       description: "1873年に渋沢栄一らが設立した日本初の銀行。株式会社の仕組みを広め、鉄道・紡績・製紙など日本の近代産業を支える原動力となった。"
     },
@@ -993,7 +993,7 @@
       era: "meiji",
       category: "thought",
       linkedIds: ["fig_noguchi", "fig_genpaku"],
-      imagePath: "assets/cards/rel_saikingaku.png",
+      imagePath: "assets/rel_saikingaku.png",
       learningAxis: "蘭学から世界の近代医学へ",
       description: "野口英世が感染症の原因究明に取り組んだ細菌学と黄熱病研究。江戸の杉田玄白が開いた西洋医学の道は、やがて世界で活躍する医学者へとつながった。"
     }
@@ -1999,7 +1999,7 @@
       era: "ancient",
       curriculumTier: "elementary",
       linkedIds: ["rel_kinin", "rel_gishiwajinden", "rel_dokyo", "rel_magatama", "fig_wakatakeru", "fig_nintoku"],
-      imagePath: "assets/cards/fig_himiko.png",
+      imagePath: "assets/fig_himiko.png",
       learningAxis: "邪馬台国・魏志倭人伝・金印",
       description: "弥生時代後期に邪馬台国を治めたとされる女王。中国の魏に使いを送り、親魏倭王の称号と銅鏡を贈られたと『魏志倭人伝』に記されている。"
     },
@@ -2011,7 +2011,7 @@
       era: "ancient",
       curriculumTier: "elementary",
       linkedIds: ["rel_kani12", "rel_kenpo17", "rel_horyuji", "rel_kenzuishi", "fig_imoko", "fig_nakanooe"],
-      imagePath: "assets/cards/fig_shotoku.png",
+      imagePath: "assets/fig_shotoku.png",
       learningAxis: "冠位十二階・十七条の憲法・法隆寺",
       description: "推古天皇の摂政として政治を進めたとされる（厩戸王）。冠位十二階や十七条の憲法を定め、遣隋使を派遣して大陸の文化や仏教を取り入れたと伝わる。"
     },
@@ -2023,7 +2023,7 @@
       era: "ancient",
       curriculumTier: "elementary",
       linkedIds: ["rel_kenzuishi", "rel_horyuji", "rel_kani12", "rel_kenpo17", "fig_shotoku"],
-      imagePath: "assets/cards/fig_imoko.png",
+      imagePath: "assets/fig_imoko.png",
       learningAxis: "遣隋使・隋・対等な外交",
       description: "聖徳太子の命を受け、607年に遣隋使として中国の隋へ渡った外交官。対等な外交を目指し、大陸の進んだ文化や制度を日本へ伝える架け橋となった。"
     },
@@ -2035,7 +2035,7 @@
       era: "ancient",
       curriculumTier: "elementary",
       linkedIds: ["rel_taika", "rel_kamatari", "rel_kochikomin", "rel_jinshin", "fig_kamatari", "fig_shotoku"],
-      imagePath: "assets/cards/fig_nakanooe.png",
+      imagePath: "assets/fig_nakanooe.png",
       learningAxis: "大化の改新・乙巳の変・天智天皇",
       description: "中臣鎌足と協力して蘇我氏を倒し、大化の改新を進めた皇子（のちの天智天皇）。公地公民の原則など、天皇中心の国づくりを進めた。"
     },
@@ -2047,7 +2047,7 @@
       era: "ancient",
       curriculumTier: "elementary",
       linkedIds: ["rel_taika", "rel_kamatari", "rel_kochikomin", "rel_taihoritsuryo", "fig_nakanooe", "fig_michinaga"],
-      imagePath: "assets/cards/fig_kamatari.png",
+      imagePath: "assets/fig_kamatari.png",
       learningAxis: "大化の改新・藤原氏・藤原姓",
       description: "中大兄皇子とともに蘇我氏を倒し、大化の改新を支えた政治家。のちに天智天皇から「藤原」の姓を賜り、長く朝廷を支える藤原氏の祖となった。"
     },
@@ -2060,7 +2060,7 @@
       era: "nara_heian",
       curriculumTier: "elementary",
       linkedIds: ["rel_todaiji", "rel_daibutsu", "rel_kokubunji", "rel_heijokyo", "fig_gyoki", "fig_ganjin", "fig_unkei"],
-      imagePath: "assets/cards/fig_shomu.png",
+      imagePath: "assets/fig_shomu.png",
       learningAxis: "東大寺・奈良の大仏・国分寺",
       description: "飢饉や疫病から国を安定させるため、仏教の力に頼って全国に国分寺・国分尼寺を建て、都の東大寺に奈良の大仏を造立した天皇。"
     },
@@ -2072,7 +2072,7 @@
       era: "nara_heian",
       curriculumTier: "elementary",
       linkedIds: ["rel_todaiji", "rel_daibutsu", "rel_tameike", "rel_hashi", "fig_shomu"],
-      imagePath: "assets/cards/fig_gyoki.png",
+      imagePath: "assets/fig_gyoki.png",
       learningAxis: "奈良の大仏・東大寺・民衆への布教",
       description: "人々に仏教を広めながら、ため池や橋づくりなど暮らしを支える社会事業を行った僧。聖武天皇に招かれ、奈良の大仏造立に力を尽くした。"
     },
@@ -2084,7 +2084,7 @@
       era: "nara_heian",
       curriculumTier: "elementary",
       linkedIds: ["rel_toshodaiji", "rel_kairitsu", "rel_kentoshi", "rel_ganjinzo", "fig_shomu"],
-      imagePath: "assets/cards/fig_ganjin.png",
+      imagePath: "assets/fig_ganjin.png",
       learningAxis: "唐招提寺・戒律・唐からの渡来",
       description: "正しい仏教の戒律を伝えるため、5度の失敗と失明という苦難を乗り越えて唐から来日した高僧。奈良に唐招提寺を建立した。"
     },
@@ -2096,7 +2096,7 @@
       era: "nara_heian",
       curriculumTier: "elementary",
       linkedIds: ["rel_sekkan", "rel_konoyoba", "rel_heiankyo", "rel_heiankyutei", "fig_kamatari", "fig_murasaki", "fig_michizane"],
-      imagePath: "assets/cards/fig_michinaga.png",
+      imagePath: "assets/fig_michinaga.png",
       learningAxis: "摂関政治・藤原氏・この世をば",
       description: "娘たちを天皇のきさきにして摂関政治の絶頂期を築いた貴族。娘の彰子には紫式部が仕え、華やかな平安貴族文化が栄えた。"
     },
@@ -2108,7 +2108,7 @@
       era: "nara_heian",
       curriculumTier: "elementary",
       linkedIds: ["rel_genji", "rel_kanamoji", "rel_heiankyutei", "rel_junihitoe", "fig_michinaga", "fig_seishonagon", "fig_norinaga"],
-      imagePath: "assets/cards/fig_murasaki.png",
+      imagePath: "assets/fig_murasaki.png",
       learningAxis: "源氏物語・平安時代の貴族・かな文字",
       description: "藤原道長の娘・彰子に仕えた女房で、かな文字を用いて長編物語『源氏物語』を著した。『紫式部日記』には当時の宮廷生活が記されている。"
     },
@@ -2120,7 +2120,7 @@
       era: "nara_heian",
       curriculumTier: "elementary",
       linkedIds: ["rel_makura", "rel_kanamoji", "rel_heiankyutei", "rel_okashi", "fig_murasaki"],
-      imagePath: "assets/cards/fig_seishonagon.png",
+      imagePath: "assets/fig_seishonagon.png",
       learningAxis: "枕草子・平安時代の貴族・かな文字",
       description: "一条天皇の皇后・定子に仕えた女房。四季の移ろいや宮廷の出来事を「をかし」の美意識でつづった随筆『枕草子』を著した。"
     },
@@ -2132,7 +2132,7 @@
       era: "nara_heian",
       curriculumTier: "elementary",
       linkedIds: ["rel_itsukushima", "rel_bushi_rise", "rel_genpei", "rel_heiankyutei", "fig_yoshiie", "fig_yoritomo", "fig_yoshitsune"],
-      imagePath: "assets/cards/fig_kiyomori.png",
+      imagePath: "assets/fig_kiyomori.png",
       learningAxis: "平氏・日宋貿易・厳島神社",
       description: "武士として初めて太政大臣となり平氏政権を築いた人物。大輪田泊を整備して日宋貿易を盛んにし、海上に美しい厳島神社を造営した。"
     },
@@ -2145,7 +2145,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "elementary",
       linkedIds: ["rel_kamakurabakufu", "rel_gokenin", "rel_shugojito", "rel_samuraidokoro", "fig_yoshitsune", "fig_masako", "fig_tokimune", "fig_kiyomori"],
-      imagePath: "assets/cards/fig_yoritomo.png",
+      imagePath: "assets/fig_yoritomo.png",
       learningAxis: "鎌倉幕府・御恩と奉公・守護と地頭",
       description: "平氏を滅ぼして鎌倉に武家政権（鎌倉幕府）を開き、のちに征夷大将軍となった武将。侍所を置き、守護・地頭や御家人との主従関係を築いた。"
     },
@@ -2157,7 +2157,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "elementary",
       linkedIds: ["rel_genpei", "rel_benkei", "rel_kamakurabakufu", "rel_bushi_rise", "fig_yoritomo", "fig_kiyomori"],
-      imagePath: "assets/cards/fig_yoshitsune.png",
+      imagePath: "assets/fig_yoshitsune.png",
       learningAxis: "壇ノ浦の戦い・一ノ谷の戦い・弁慶",
       description: "兄・源頼朝を助けて一ノ谷・屋島・壇ノ浦の戦いで平氏を破った天才武将。武蔵坊弁慶との物語や悲劇の最期で長く語り継がれている。"
     },
@@ -2169,7 +2169,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "elementary",
       linkedIds: ["rel_genko", "rel_mokoemaki", "rel_borui", "rel_kamakurabakufu", "fig_yoritomo", "fig_masako", "fig_nichiren"],
-      imagePath: "assets/cards/fig_tokimune.png",
+      imagePath: "assets/fig_tokimune.png",
       learningAxis: "元寇・文永の役・弘安の役",
       description: "鎌倉幕府の執権として、二度にわたる元（モンゴル帝国）の襲来「元寇」に立ち向かい、博多湾の防塁築造などの防衛を指揮した。"
     },
@@ -2181,7 +2181,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "elementary",
       linkedIds: ["rel_kinkaku", "rel_kango", "rel_nichimin", "rel_kitayama", "fig_takauji", "fig_yoshimasa", "fig_sesshu", "fig_zeami"],
-      imagePath: "assets/cards/fig_yoshimitsu.png",
+      imagePath: "assets/fig_yoshimitsu.png",
       learningAxis: "金閣・勘合貿易・北山文化",
       description: "室町幕府の3代将軍。南北朝を統一し、勘合を用いた日明貿易で大きな利益を上げた。京都に金閣を建て、華やかな北山文化を育んだ。"
     },
@@ -2193,7 +2193,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "elementary",
       linkedIds: ["rel_ginkaku", "rel_onin", "rel_muromachibakufu", "rel_suibokuga", "fig_yoshimitsu", "fig_sesshu", "fig_zeami"],
-      imagePath: "assets/cards/fig_yoshimasa.png",
+      imagePath: "assets/fig_yoshimasa.png",
       learningAxis: "銀閣・東山文化・書院造",
       description: "室町幕府8代将軍。跡継ぎ争いから応仁の乱が起きた一方、京都の東山に銀閣を建て、わび・さびや書院造など現代にも通じる東山文化を育んだ。"
     },
@@ -2205,7 +2205,7 @@
       era: "kamakura_muromachi",
       curriculumTier: "elementary",
       linkedIds: ["rel_suibokuga", "rel_amanohashidate", "rel_sansuiga", "rel_nichimin", "fig_yoshimitsu", "fig_yoshimasa"],
-      imagePath: "assets/cards/fig_sesshu.png",
+      imagePath: "assets/fig_sesshu.png",
       learningAxis: "水墨画・天橋立図・明への渡航",
       description: "遣明船（日明貿易の船）に乗って明へ渡り、本場の水墨画を学んだ画僧。日本独自の力強い山水画を大成し、『天橋立図』などを残した。"
     },
@@ -2218,7 +2218,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_nanban", "rel_teppo", "rel_sakoku", "rel_azuchijo", "fig_nobunaga"],
-      imagePath: "assets/cards/fig_xavier.png",
+      imagePath: "assets/fig_xavier.png",
       learningAxis: "キリスト教・鉄砲伝来・南蛮貿易",
       description: "1549年に鹿児島へ上陸し、日本に初めてキリスト教を伝えたイエズス会の宣教師。ヨーロッパの学問や文化を伝える南蛮貿易のきっかけにもなった。"
     },
@@ -2230,7 +2230,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_azuchijo", "rel_rakuichi", "rel_teppo", "rel_nagashino", "fig_xavier", "fig_mitsuhide", "fig_hideyoshi", "fig_ieyasu"],
-      imagePath: "assets/cards/fig_nobunaga.png",
+      imagePath: "assets/fig_nobunaga.png",
       learningAxis: "安土城・楽市楽座・長篠の戦い",
       description: "長篠の戦いで鉄砲を巧みに活用し、天下統一へ大きく前進した戦国武将。楽市・楽座で商業を活性化させ、壮大な安土城を築いた。"
     },
@@ -2242,7 +2242,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_osakajo", "rel_kenchi", "rel_katanagari", "rel_honnoji", "fig_nobunaga", "fig_mitsuhide", "fig_ieyasu"],
-      imagePath: "assets/cards/fig_hideyoshi.png",
+      imagePath: "assets/fig_hideyoshi.png",
       learningAxis: "刀狩・太閤検地・大阪城",
       description: "織田信長のあとを継いで全国統一を成し遂げた武将。大阪城を築き、太閤検地と刀狩によって武士と農民の身分をはっきり分けた。"
     },
@@ -2254,7 +2254,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_edobakufu", "rel_sekigahara", "rel_kyoho", "rel_toshogu", "fig_nobunaga", "fig_hideyoshi", "fig_iemitsu", "fig_yoshimune"],
-      imagePath: "assets/cards/fig_ieyasu.png",
+      imagePath: "assets/fig_ieyasu.png",
       learningAxis: "関ヶ原の戦い・江戸幕府・征夷大将軍",
       description: "関ヶ原の戦いに勝利して江戸幕府を開き、大坂の陣で豊臣氏を滅ぼして約260年続く泰平の世の礎を築いた初代将軍。"
     },
@@ -2266,7 +2266,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_sankin", "rel_sakoku", "rel_goningumi", "rel_toshogu", "fig_ieyasu", "fig_perry"],
-      imagePath: "assets/cards/fig_iemitsu.png",
+      imagePath: "assets/fig_iemitsu.png",
       learningAxis: "参勤交代・鎖国政策・江戸幕府の支配",
       description: "江戸幕府3代将軍。参勤交代の制度化や鎖国体制の完成によって幕府の支配を揺るぎないものにし、祖父・家康をまつる日光東照宮を大改築した。"
     },
@@ -2278,7 +2278,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_joruri", "rel_edobakufu", "rel_haiku", "rel_ukiyoe", "fig_basho"],
-      imagePath: "assets/cards/fig_chikamatsu.png",
+      imagePath: "assets/fig_chikamatsu.png",
       learningAxis: "人形浄瑠璃・曽根崎心中・元禄文化",
       description: "江戸時代の元禄文化を代表する脚本家。町人の恋や人情を描いた『曽根崎心中』など、人形浄瑠璃や歌舞伎の名作を数多く生み出した。"
     },
@@ -2290,7 +2290,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_tokaido53", "rel_ukiyoe", "rel_sankin", "rel_tabigasa", "fig_hokusai", "fig_basho"],
-      imagePath: "assets/cards/fig_hiroshige.png",
+      imagePath: "assets/fig_hiroshige.png",
       learningAxis: "東海道五十三次・浮世絵・江戸の旅",
       description: "雨・雪・夕暮れなど日本の四季の情緒を美しく描いた浮世絵師。江戸から京都までの宿場を描いた『東海道五十三次』で旅ブームを盛り上げた。"
     },
@@ -2302,7 +2302,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_kokugaku", "rel_kojiki", "rel_genji", "rel_edobakufu", "fig_genpaku", "fig_murasaki"],
-      imagePath: "assets/cards/fig_norinaga.png",
+      imagePath: "assets/fig_norinaga.png",
       learningAxis: "国学・古事記伝・古事記",
       description: "日本の古典を実証的に研究する「国学」を大成した学者。35年かけて『古事記伝』を完成させ、『源氏物語』の美意識「もののあはれ」を解き明かした。"
     },
@@ -2314,7 +2314,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_kaitai", "rel_saikingaku", "rel_ryotaku", "rel_rangaku", "fig_norinaga", "fig_ino", "fig_tanuma", "fig_noguchi"],
-      imagePath: "assets/cards/fig_genpaku.png",
+      imagePath: "assets/fig_genpaku.png",
       learningAxis: "解体新書・蘭学・前野良沢",
       description: "前野良沢らとともにオランダ語の医学書『ターヘル・アナトミア』を苦労して翻訳し、『解体新書』を出版。蘭学の発展のきっかけをつくった。"
     },
@@ -2326,7 +2326,7 @@
       era: "sengoku_edo",
       curriculumTier: "elementary",
       linkedIds: ["rel_inozu", "rel_sokuryo", "rel_rangaku", "rel_tabigasa", "fig_genpaku", "fig_basho"],
-      imagePath: "assets/cards/fig_ino.png",
+      imagePath: "assets/fig_ino.png",
       learningAxis: "伊能図・測量器具・日本全国の測量",
       description: "50歳を過ぎてから天文学・測量を学び、測量器具を携えて蝦夷地から日本全国を歩いて測量。驚くほど正確な日本地図「伊能図」のもとを作り上げた。"
     },
@@ -2339,7 +2339,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_kurofune", "rel_washin", "rel_kaikoku", "rel_sakoku", "fig_katsu", "fig_ryoma"],
-      imagePath: "assets/cards/fig_perry.png",
+      imagePath: "assets/fig_perry.png",
       learningAxis: "黒船・日米和親条約・開国",
       description: "1853年に蒸気軍艦「黒船」を率いて浦賀に来航したアメリカ東インド艦隊司令長官。翌年、日米和親条約を結び、日本の開国のきっかけとなった。"
     },
@@ -2351,7 +2351,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_muketsu", "rel_kaikoku", "rel_edobakufu", "rel_taisei", "fig_saigo", "fig_ryoma", "fig_fukuzawa"],
-      imagePath: "assets/cards/fig_katsu.png",
+      imagePath: "assets/fig_katsu.png",
       learningAxis: "江戸城無血開城・咸臨丸・幕末の政治",
       description: "咸臨丸で太平洋を横断した幕末の海軍奉行。戊辰戦争の危機に際し、西郷隆盛と会談して「江戸城無血開城」を実現し、江戸の町を戦火から救った。"
     },
@@ -2363,7 +2363,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_saccho", "rel_meijiishin", "rel_muketsu", "rel_seinan", "fig_katsu", "fig_okubo", "fig_kido", "fig_ryoma"],
-      imagePath: "assets/cards/fig_saigo.png",
+      imagePath: "assets/fig_saigo.png",
       learningAxis: "薩長同盟・明治維新・西南戦争",
       description: "薩摩藩の中心として薩長同盟・江戸城無血開城・明治維新を成し遂げた英雄。のちに政府の方針と対立し、最後の内戦「西南戦争」で命を落とした。"
     },
@@ -2375,7 +2375,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_haihan", "rel_shokusan", "rel_iwakura", "rel_meijiishin", "fig_saigo", "fig_kido", "fig_ito", "fig_shibusawa"],
-      imagePath: "assets/cards/fig_okubo.png",
+      imagePath: "assets/fig_okubo.png",
       learningAxis: "廃藩置県・殖産興業・岩倉使節団",
       description: "明治政府の中心として廃藩置県を断行し、岩倉使節団で欧米を視察。富岡製糸場など近代産業を育てる「殖産興業」を力強く進めた。"
     },
@@ -2387,7 +2387,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_saccho", "rel_gokajo", "rel_haihan", "rel_meijiishin", "fig_saigo", "fig_okubo", "fig_ryoma", "fig_meiji"],
-      imagePath: "assets/cards/fig_kido.png",
+      imagePath: "assets/fig_kido.png",
       learningAxis: "薩長同盟・五箇条の御誓文・明治維新",
       description: "長州藩の中心（桂小五郎）として薩長同盟を結び、明治維新を推進。新政府の方針「五箇条の御誓文」の起草や版籍奉還・廃藩置県に尽くした。"
     },
@@ -2399,7 +2399,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_meijiishin", "rel_gokajo", "rel_meijikenpo", "rel_bunmei", "fig_kido", "fig_ito", "fig_saigo", "fig_togo"],
-      imagePath: "assets/cards/fig_meiji.png",
+      imagePath: "assets/fig_meiji.png",
       learningAxis: "大日本帝国憲法・明治維新・文明開化",
       description: "江戸から東京へ都を移し、五箇条の御誓文・大日本帝国憲法の発布など、日本の近代化と文明開化の時代を象徴した明治時代の天皇。"
     },
@@ -2411,7 +2411,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_gakumon", "rel_bunmei", "rel_rangaku", "rel_muketsu", "fig_ito", "fig_okuma", "fig_katsu", "fig_noguchi"],
-      imagePath: "assets/cards/fig_fukuzawa.png",
+      imagePath: "assets/fig_fukuzawa.png",
       learningAxis: "学問のすゝめ・慶應義塾・文明開化",
       description: "蘭学や英学を学び、慶應義塾を創設した思想家・教育者。『学問のすゝめ』で人々の平等と学びの大切さを説き、文明開化をけん引した。"
     },
@@ -2423,7 +2423,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_minken", "rel_kokkai", "rel_naikaku", "rel_bunmei", "fig_itagaki", "fig_ito", "fig_fukuzawa"],
-      imagePath: "assets/cards/fig_okuma.png",
+      imagePath: "assets/fig_okuma.png",
       learningAxis: "早稲田大学・立憲改進党・内閣制度",
       description: "早い時期の国会開設を訴えて立憲改進党を結成し、のちに内閣総理大臣も務めた政治家。東京専門学校（現在の早稲田大学）を創立した。"
     },
@@ -2435,7 +2435,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_minken", "rel_kokkai", "rel_meijikenpo", "rel_gokajo", "fig_okuma", "fig_ito"],
-      imagePath: "assets/cards/fig_itagaki.png",
+      imagePath: "assets/fig_itagaki.png",
       learningAxis: "自由民権運動・国会開設運動・自由党",
       description: "民撰議院設立建白書を提出し、国民が参加する国会開設を求める「自由民権運動」を広げた政治家。日本初の本格的な政党「自由党」を結成した。"
     },
@@ -2447,7 +2447,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_meijikenpo", "rel_naikaku", "rel_kokkai", "rel_iwakura", "fig_meiji", "fig_okubo", "fig_okuma", "fig_itagaki", "fig_fukuzawa"],
-      imagePath: "assets/cards/fig_ito.png",
+      imagePath: "assets/fig_ito.png",
       learningAxis: "初代内閣総理大臣・大日本帝国憲法・帝国議会",
       description: "欧米の憲法を調査したのち、内閣制度を創設して日本の初代内閣総理大臣となった政治家。大日本帝国憲法の制定と国会開設を中心となって進めた。"
     },
@@ -2459,7 +2459,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_treaty_rev", "rel_portsmouth", "rel_meijikenpo", "rel_iwakura", "fig_komura", "fig_ito"],
-      imagePath: "assets/cards/fig_mutsu.png",
+      imagePath: "assets/fig_mutsu.png",
       learningAxis: "不平等条約・領事裁判権・日英通商航海条約",
       description: "明治政府の外務大臣として粘り強い外交交渉を進め、1894年にイギリスと日英通商航海条約を結んで「領事裁判権」の撤廃に成功した外交官。"
     },
@@ -2471,7 +2471,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_nichiro", "rel_portsmouth", "rel_kurofune", "rel_meijiishin", "fig_komura", "fig_meiji"],
-      imagePath: "assets/cards/fig_togo.png",
+      imagePath: "assets/fig_togo.png",
       learningAxis: "日露戦争・日本海海戦・連合艦隊",
       description: "日露戦争で連合艦隊司令長官を務め、1905年の日本海海戦でロシアのバルチック艦隊を破った海軍軍人。講和への大きな転機となった。"
     },
@@ -2483,7 +2483,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_portsmouth", "rel_treaty_rev", "rel_nichiro", "rel_naikaku", "fig_mutsu", "fig_togo"],
-      imagePath: "assets/cards/fig_komura.png",
+      imagePath: "assets/fig_komura.png",
       learningAxis: "ポーツマス条約・関税自主権・条約改正",
       description: "日露戦争後のポーツマス条約で全権として講和を結び、1911年には念願の「関税自主権」を回復して不平等条約の改正を成し遂げた外交官。"
     },
@@ -2495,7 +2495,7 @@
       era: "meiji",
       curriculumTier: "elementary",
       linkedIds: ["rel_saikingaku", "rel_bunmei", "rel_gakumon", "rel_kaitai", "fig_genpaku", "fig_fukuzawa"],
-      imagePath: "assets/cards/fig_noguchi.png",
+      imagePath: "assets/fig_noguchi.png",
       learningAxis: "細菌学・黄熱病研究・医学研究",
       description: "幼い頃の左手のやけどを乗り越えて医学を志し、アメリカやアフリカで感染症・黄熱病の研究に命を捧げた世界的細菌学者。"
     }
@@ -2510,7 +2510,7 @@
       era: "ancient",
       category: "tool",
       linkedIds: ["fig_himiko", "fig_nintoku"],
-      imagePath: "assets/cards/rel_dokyo.png",
+      imagePath: "assets/rel_dokyo.png",
       learningAxis: "弥生時代・魏との交流",
       description: "青銅で造られた鏡。『魏志倭人伝』には、魏の皇帝から卑弥呼へ100枚の銅鏡が贈られたと記されている。"
     },
@@ -2522,7 +2522,7 @@
       era: "ancient",
       category: "tool",
       linkedIds: ["fig_himiko", "fig_nintoku"],
-      imagePath: "assets/cards/rel_magatama.png",
+      imagePath: "assets/rel_magatama.png",
       learningAxis: "弥生・古墳時代の装身具",
       description: "ヒスイなどを曲玉形に磨いた古代の装身具。弥生・古墳時代の祭りや王の権威を示す重要資料として各地から出土している。"
     },
@@ -2534,7 +2534,7 @@
       era: "ancient",
       category: "work",
       linkedIds: ["fig_himiko"],
-      imagePath: "assets/cards/rel_gishiwajinden.png",
+      imagePath: "assets/rel_gishiwajinden.png",
       learningAxis: "中国の歴史書・邪馬台国",
       description: "中国の歴史書『三国志』の一部。当時の日本（倭）の暮らしや、邪馬台国の女王・卑弥呼の様子が記録されている。"
     },
@@ -2546,7 +2546,7 @@
       era: "ancient",
       category: "heritage",
       linkedIds: ["fig_shotoku", "fig_imoko"],
-      imagePath: "assets/cards/rel_horyuji.png",
+      imagePath: "assets/rel_horyuji.png",
       learningAxis: "飛鳥文化・世界最古級の木造建築",
       description: "聖徳太子ゆかりの寺院として奈良県斑鳩に建てられた。現存する世界最古級の木造建築群として世界遺産に登録されている。"
     },
@@ -2558,7 +2558,7 @@
       era: "ancient",
       category: "politics",
       linkedIds: ["fig_shotoku", "fig_imoko"],
-      imagePath: "assets/cards/rel_kenpo17.png",
+      imagePath: "assets/rel_kenpo17.png",
       learningAxis: "飛鳥時代・役人の心構え",
       description: "604年に聖徳太子が定めたとされる役人の心得。「和を以て貴しとなす」など、天皇中心の協調ある政治を目指した。"
     },
@@ -2570,7 +2570,7 @@
       era: "ancient",
       category: "politics",
       linkedIds: ["fig_shotoku", "fig_imoko"],
-      imagePath: "assets/cards/rel_kani12.png",
+      imagePath: "assets/rel_kani12.png",
       learningAxis: "能力重視の人材登用",
       description: "家柄だけでなく個人の才能や功績によって12段階の位を与え、冠の色で区別した制度。天皇中心の政治の土台となった。"
     },
@@ -2582,7 +2582,7 @@
       era: "ancient",
       category: "diplomacy",
       linkedIds: ["fig_shotoku", "fig_imoko"],
-      imagePath: "assets/cards/rel_kenzuishi.png",
+      imagePath: "assets/rel_kenzuishi.png",
       learningAxis: "大陸との外交・小野妹子",
       description: "中国の隋と対等な外交を結び、進んだ政治制度や仏教文化を学ぶために小野妹子らを派遣した使節団。"
     },
@@ -2594,7 +2594,7 @@
       era: "ancient",
       category: "event",
       linkedIds: ["fig_nakanooe", "fig_kamatari"],
-      imagePath: "assets/cards/rel_taika.png",
+      imagePath: "assets/rel_taika.png",
       learningAxis: "645年・政治改革",
       description: "645年に中大兄皇子と中臣鎌足が蘇我入鹿を倒したことをきっかけに始まった、天皇中心の律令国家づくりへの大改革。"
     },
@@ -2606,7 +2606,7 @@
       era: "ancient",
       category: "event",
       linkedIds: ["fig_nakanooe", "fig_kamatari", "fig_michinaga"],
-      imagePath: "assets/cards/rel_kamatari.png",
+      imagePath: "assets/rel_kamatari.png",
       learningAxis: "改革の協力者・藤原氏の祖",
       description: "中大兄皇子と中臣鎌足が蘇我氏を倒した乙巳の変の盟約。鎌足はのちに「藤原」の姓を賜り、藤原氏の祖となった。"
     },
@@ -2618,7 +2618,7 @@
       era: "ancient",
       category: "politics",
       linkedIds: ["fig_nakanooe", "fig_kamatari"],
-      imagePath: "assets/cards/rel_kochikomin.png",
+      imagePath: "assets/rel_kochikomin.png",
       learningAxis: "土地と人々の国家支配",
       description: "豪族が私有していた土地と人々をすべて国家のものとし、戸籍を作って口分田を分け与える律令国家の基本原則。"
     },
@@ -2631,7 +2631,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_shomu", "fig_gyoki", "fig_unkei"],
-      imagePath: "assets/cards/rel_todaiji.png",
+      imagePath: "assets/rel_todaiji.png",
       learningAxis: "天平文化・聖武天皇と行基の共通遺産",
       description: "聖武天皇が全国の国分寺の中心として平城京に建てた大寺院。行基も民衆の協力を集めて大仏造立を支え、のちに運慶らが南大門の仁王像を彫った。"
     },
@@ -2643,7 +2643,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_shomu", "fig_gyoki", "fig_unkei"],
-      imagePath: "assets/cards/rel_daibutsu.png",
+      imagePath: "assets/rel_daibutsu.png",
       learningAxis: "国家の安定・大仏造立",
       description: "東大寺に安置された高さ約15メートルの金銅盧舎那仏。聖武天皇の発願のもと、行基らの協力によって全国から多くの人々が関わった。"
     },
@@ -2655,7 +2655,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_shomu"],
-      imagePath: "assets/cards/rel_kokubunji.png",
+      imagePath: "assets/rel_kokubunji.png",
       learningAxis: "鎮護国家の仏教政策",
       description: "仏教の力で国を守るため、聖武天皇が全国の国ごとに建立を命じた官立の寺院と尼寺。"
     },
@@ -2667,7 +2667,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_gyoki"],
-      imagePath: "assets/cards/rel_tameike.png",
+      imagePath: "assets/rel_tameike.png",
       learningAxis: "行基の社会事業・農業振興",
       description: "干ばつから農地を守るため、行基が民衆とともに各地に築いた農業用の貯水池。暮らしを豊かにする土木事業の象徴。"
     },
@@ -2679,7 +2679,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_gyoki"],
-      imagePath: "assets/cards/rel_hashi.png",
+      imagePath: "assets/rel_hashi.png",
       learningAxis: "行基の交通整備",
       description: "川を渡る人々の安全と往来のために行基が架けた橋。山崎橋をはじめ多くの橋や宿舎（布施屋）が整備された。"
     },
@@ -2691,7 +2691,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_ganjin"],
-      imagePath: "assets/cards/rel_toshodaiji.png",
+      imagePath: "assets/rel_toshodaiji.png",
       learningAxis: "天平文化・鑑真が建立した寺",
       description: "来日した鑑真が、仏教の戒律を学ぶ道場として奈良に建立した寺院。金堂は天平時代の建築美を今に伝える。"
     },
@@ -2703,7 +2703,7 @@
       era: "nara_heian",
       category: "thought",
       linkedIds: ["fig_ganjin", "fig_shinran"],
-      imagePath: "assets/cards/rel_kairitsu.png",
+      imagePath: "assets/rel_kairitsu.png",
       learningAxis: "正式な僧になるための決まり",
       description: "仏教の修行者が守るべき規律。鑑真は東大寺に戒壇を設け、日本に正しい授戒の制度を確立した。"
     },
@@ -2715,7 +2715,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_ganjin"],
-      imagePath: "assets/cards/rel_ganjinzo.png",
+      imagePath: "assets/rel_ganjinzo.png",
       learningAxis: "脱活乾漆造・日本最古の肖像彫刻",
       description: "失明しながらも来日を果たした鑑真の穏やかな姿を、弟子たちが写し取った国宝の坐像。苦難を乗り越えた信念を今に伝える。"
     },
@@ -2727,7 +2727,7 @@
       era: "nara_heian",
       category: "politics",
       linkedIds: ["fig_michinaga", "fig_kamatari"],
-      imagePath: "assets/cards/rel_sekkan.png",
+      imagePath: "assets/rel_sekkan.png",
       learningAxis: "藤原氏の権力基盤",
       description: "天皇が幼いときは摂政、成人後は関白として政務を補佐し、藤原氏が朝廷の実権を握った平安時代中期の政治のしくみ。"
     },
@@ -2739,7 +2739,7 @@
       era: "nara_heian",
       category: "work",
       linkedIds: ["fig_michinaga"],
-      imagePath: "assets/cards/rel_konoyoba.png",
+      imagePath: "assets/rel_konoyoba.png",
       learningAxis: "望月の歌・藤原氏の栄華",
       description: "「この世をば わが世とぞ思ふ 望月の…」と藤原道長が詠んだ有名な和歌。満月のように欠けることのない繁栄を表している。"
     },
@@ -2751,7 +2751,7 @@
       era: "nara_heian",
       category: "heritage",
       linkedIds: ["fig_michinaga", "fig_murasaki", "fig_seishonagon", "fig_kiyomori"],
-      imagePath: "assets/cards/rel_heiankyutei.png",
+      imagePath: "assets/rel_heiankyutei.png",
       learningAxis: "国風文化の舞台・宮廷サロン",
       description: "天皇や后、女房たちが教養と美意識を競い合った華やかな宮廷空間。紫式部と清少納言もそれぞれの后のもとで活躍した。"
     },
@@ -2763,7 +2763,7 @@
       era: "nara_heian",
       category: "work",
       linkedIds: ["fig_murasaki", "fig_norinaga"],
-      imagePath: "assets/cards/rel_genji.png",
+      imagePath: "assets/rel_genji.png",
       learningAxis: "国風文化・世界最古級の長編小説",
       description: "紫式部が全54帖にわたって描いた長編物語。光源氏をはじめとする貴族たちの人間模様や心の機微が繊細につづられている。"
     },
@@ -2775,7 +2775,7 @@
       era: "nara_heian",
       category: "work",
       linkedIds: ["fig_murasaki", "fig_seishonagon", "fig_michizane"],
-      imagePath: "assets/cards/rel_kanamoji.png",
+      imagePath: "assets/rel_kanamoji.png",
       learningAxis: "日本独自の文字・国風文化",
       description: "漢字をもとに日本で生み出されたひらがな・カタカナ。日本語の繊細な感情を表現できるようになり、物語や和歌が大きく花開いた。"
     },
@@ -2787,7 +2787,7 @@
       era: "nara_heian",
       category: "tool",
       linkedIds: ["fig_murasaki"],
-      imagePath: "assets/cards/rel_junihitoe.png",
+      imagePath: "assets/rel_junihitoe.png",
       learningAxis: "十二単・季節の色彩美",
       description: "季節に合わせて絹の衣を重ね、色の組み合わせ（襲の色目）を楽しんだ女房装束（十二単）。国風文化の美意識を象徴する。"
     },
@@ -2799,7 +2799,7 @@
       era: "nara_heian",
       category: "work",
       linkedIds: ["fig_seishonagon"],
-      imagePath: "assets/cards/rel_makura.png",
+      imagePath: "assets/rel_makura.png",
       learningAxis: "日本三大随筆・春はあけぼの",
       description: "清少納言が鋭い観察眼で四季の美しさや日常の面白さを書いた随筆。「春はあけぼの」の書き出しで広く親しまれている。"
     },
@@ -2811,7 +2811,7 @@
       era: "nara_heian",
       category: "thought",
       linkedIds: ["fig_seishonagon"],
-      imagePath: "assets/cards/rel_okashi.png",
+      imagePath: "assets/rel_okashi.png",
       learningAxis: "知的で軽やかな美意識",
       description: "『枕草子』を貫く「趣がある・気が利いている・明るい美しさ」を表す言葉。『源氏物語』の「もののあはれ」とよく対比される。"
     },
@@ -2824,7 +2824,7 @@
       era: "kamakura_muromachi",
       category: "politics",
       linkedIds: ["fig_yoritomo", "fig_yoshitsune", "fig_tokimune", "fig_masako", "fig_unkei", "fig_shinran", "fig_nichiren", "fig_takauji"],
-      imagePath: "assets/cards/rel_kamakurabakufu.png",
+      imagePath: "assets/rel_kamakurabakufu.png",
       learningAxis: "日本初の武家政権",
       description: "源頼朝が三方を山、一方を海に囲まれた鎌倉に開いた武士の政権。のちに北条氏が執権として政治を支え、元寇から国を守った。"
     },
@@ -2836,7 +2836,7 @@
       era: "kamakura_muromachi",
       category: "politics",
       linkedIds: ["fig_yoritomo", "fig_masako", "fig_tokimune"],
-      imagePath: "assets/cards/rel_gokenin.png",
+      imagePath: "assets/rel_gokenin.png",
       learningAxis: "御恩と奉公・封建制度",
       description: "将軍から領地を保障される「御恩」を受ける代わりに、戦いや警備で「奉公」する主従関係を結んだ鎌倉幕府の武士たち。"
     },
@@ -2848,7 +2848,7 @@
       era: "kamakura_muromachi",
       category: "politics",
       linkedIds: ["fig_yoritomo", "fig_masako", "fig_takauji"],
-      imagePath: "assets/cards/rel_shugojito.png",
+      imagePath: "assets/rel_shugojito.png",
       learningAxis: "全国支配の役職",
       description: "国ごとの治安維持を担う「守護」と、荘園や公領の年貢徴収・管理を担う「地頭」。頼朝が全国に配置し、武士の支配を広げた。"
     },
@@ -2860,7 +2860,7 @@
       era: "kamakura_muromachi",
       category: "heritage",
       linkedIds: ["fig_yoritomo", "fig_yoshiie"],
-      imagePath: "assets/cards/rel_samuraidokoro.png",
+      imagePath: "assets/rel_samuraidokoro.png",
       learningAxis: "鎌倉幕府の軍事・警察機構",
       description: "源頼朝が御家人を統率し、戦時の指揮や治安維持を行うために設けた鎌倉幕府の中枢機関。政所・問注所と並ぶ重要機構。"
     },
@@ -2872,7 +2872,7 @@
       era: "kamakura_muromachi",
       category: "event",
       linkedIds: ["fig_tokimune", "fig_nichiren"],
-      imagePath: "assets/cards/rel_genko.png",
+      imagePath: "assets/rel_genko.png",
       learningAxis: "文永の役・弘安の役",
       description: "1274年と1281年に元（モンゴル帝国）と高麗の連合軍が九州北部へ攻め寄せた出来事。執権・北条時宗のもと御家人らが防戦した。"
     },
@@ -2884,7 +2884,7 @@
       era: "kamakura_muromachi",
       category: "work",
       linkedIds: ["fig_tokimune"],
-      imagePath: "assets/cards/rel_mokoemaki.png",
+      imagePath: "assets/rel_mokoemaki.png",
       learningAxis: "元寇を伝える歴史絵巻",
       description: "元寇で戦った御家人・竹崎季長が自らの活躍と恩賞を願って描かせた絵巻。集団戦法や火薬兵器「てつはう」の様子がわかる。"
     },
@@ -2896,7 +2896,7 @@
       era: "kamakura_muromachi",
       category: "heritage",
       linkedIds: ["fig_tokimune"],
-      imagePath: "assets/cards/rel_borui.png",
+      imagePath: "assets/rel_borui.png",
       learningAxis: "二度目の襲来に備えた石垣",
       description: "文永の役のあと、北条時宗の命で九州の御家人らが博多湾沿岸約20kmに築いた石の防壁。弘安の役で元軍の上陸を阻んだ。"
     },
@@ -2908,7 +2908,7 @@
       era: "kamakura_muromachi",
       category: "heritage",
       linkedIds: ["fig_yoshimitsu", "fig_zeami"],
-      imagePath: "assets/cards/rel_kinkaku.png",
+      imagePath: "assets/rel_kinkaku.png",
       learningAxis: "北山文化の象徴・鹿苑寺",
       description: "足利義満が京都の北山に建てた金箔張りの舎利殿。寝殿造・武家造・禅宗様の様式が融合した北山文化の代表建築。"
     },
@@ -2920,7 +2920,7 @@
       era: "kamakura_muromachi",
       category: "diplomacy",
       linkedIds: ["fig_yoshimitsu"],
-      imagePath: "assets/cards/rel_kango.png",
+      imagePath: "assets/rel_kango.png",
       learningAxis: "正式な貿易船の証明書",
       description: "海賊（倭寇）と正式な貿易船を見分けるため、明と室町幕府が割り印として用いた証明書。これを用いた貿易を勘合貿易と呼ぶ。"
     },
@@ -2932,7 +2932,7 @@
       era: "kamakura_muromachi",
       category: "diplomacy",
       linkedIds: ["fig_yoshimitsu", "fig_sesshu"],
-      imagePath: "assets/cards/rel_nichimin.png",
+      imagePath: "assets/rel_nichimin.png",
       learningAxis: "室町幕府の財政と大陸交流",
       description: "足利義満が始めた明との貿易。日本から刀や銅を輸出し、明から銅銭や生糸を輸入した。雪舟もこの遣明船で明へ渡った。"
     },
@@ -2944,7 +2944,7 @@
       era: "kamakura_muromachi",
       category: "work",
       linkedIds: ["fig_yoshimitsu", "fig_zeami"],
-      imagePath: "assets/cards/rel_kitayama.png",
+      imagePath: "assets/rel_kitayama.png",
       learningAxis: "公家と武家の文化の融合",
       description: "足利義満の時代に栄えた、華やかな公家文化と力強い武家・禅宗文化が融合した文化。世阿弥による能もこの時期に大成された。"
     },
@@ -2956,7 +2956,7 @@
       era: "kamakura_muromachi",
       category: "work",
       linkedIds: ["fig_sesshu", "fig_yoshimasa"],
-      imagePath: "assets/cards/rel_suibokuga.png",
+      imagePath: "assets/rel_suibokuga.png",
       learningAxis: "墨の濃淡で描く禅の美",
       description: "色彩を使わず墨の濃淡や筆の勢いだけで自然の奥行きを表現する絵画。室町時代に禅宗とともに広まり、雪舟が日本独自の画風を確立した。"
     },
@@ -2968,7 +2968,7 @@
       era: "kamakura_muromachi",
       category: "work",
       linkedIds: ["fig_sesshu"],
-      imagePath: "assets/cards/rel_amanohashidate.png",
+      imagePath: "assets/rel_amanohashidate.png",
       learningAxis: "雪舟の代表作・実景描写",
       description: "雪舟が晩年に丹後の名勝・天橋立を高い視点から写実的に描いた国宝の水墨画。中国の模倣を超えた日本の風景画の到達点。"
     },
@@ -2980,7 +2980,7 @@
       era: "kamakura_muromachi",
       category: "work",
       linkedIds: ["fig_sesshu"],
-      imagePath: "assets/cards/rel_sansuiga.png",
+      imagePath: "assets/rel_sansuiga.png",
       learningAxis: "雄大な山と水の表現",
       description: "山や川、霧に包まれた自然を雄大に描く絵画様式。雪舟は明で本場の山水画を学び、『四季山水図』などの傑作を残した。"
     },
@@ -2993,7 +2993,7 @@
       era: "sengoku_edo",
       category: "heritage",
       linkedIds: ["fig_nobunaga", "fig_mitsuhide", "fig_xavier"],
-      imagePath: "assets/cards/rel_azuchijo.png",
+      imagePath: "assets/rel_azuchijo.png",
       learningAxis: "本格的な天守を備えた城",
       description: "織田信長が琵琶湖畔に築いた絢爛豪華な城。高層の天守閣と城下町を整備し、のちの日本の城づくりの手本となった。"
     },
@@ -3005,7 +3005,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_nobunaga"],
-      imagePath: "assets/cards/rel_rakuichi.png",
+      imagePath: "assets/rel_rakuichi.png",
       learningAxis: "自由な商業の促進",
       description: "商人の独占組織「座」を廃止し、市場の税を免除して誰でも自由に商売できるようにした経済政策。城下町の発展を促した。"
     },
@@ -3017,7 +3017,7 @@
       era: "sengoku_edo",
       category: "tool",
       linkedIds: ["fig_nobunaga", "fig_xavier", "fig_mitsuhide"],
-      imagePath: "assets/cards/rel_teppo.png",
+      imagePath: "assets/rel_teppo.png",
       learningAxis: "種子島伝来・戦術の革新",
       description: "1543年に種子島へ伝わった火縄銃。織田信長らが大量生産して集団戦術に取り入れ、戦国時代の戦い方を一変させた。"
     },
@@ -3029,7 +3029,7 @@
       era: "sengoku_edo",
       category: "event",
       linkedIds: ["fig_nobunaga", "fig_ieyasu"],
-      imagePath: "assets/cards/rel_nagashino.png",
+      imagePath: "assets/rel_nagashino.png",
       learningAxis: "1575年・馬防柵と鉄砲隊",
       description: "織田信長・徳川家康の連合軍が、馬防柵と大量の鉄砲を活かして武田勝頼の騎馬軍団を破った歴史的な合戦。"
     },
@@ -3041,7 +3041,7 @@
       era: "sengoku_edo",
       category: "heritage",
       linkedIds: ["fig_hideyoshi", "fig_mitsuhide"],
-      imagePath: "assets/cards/rel_osakajo.png",
+      imagePath: "assets/rel_osakajo.png",
       learningAxis: "天下統一の拠点・桃山文化",
       description: "豊臣秀吉が天下統一の象徴として築いた巨大な城。金箔瓦や壮大な石垣が、豪壮華麗な安土桃山文化を物語る。"
     },
@@ -3053,7 +3053,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_hideyoshi"],
-      imagePath: "assets/cards/rel_kenchi.png",
+      imagePath: "assets/rel_kenchi.png",
       learningAxis: "全国統一のものさし・石高制",
       description: "豊臣秀吉が全国共通のものさしと枡（京枡）で田畑の面積と収穫量（石高）を調べ、年貢を納める農民を確定させた政策。"
     },
@@ -3065,7 +3065,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_hideyoshi"],
-      imagePath: "assets/cards/rel_katanagari.png",
+      imagePath: "assets/rel_katanagari.png",
       learningAxis: "兵農分離・一揆の防止",
       description: "農民から刀や槍などの武器を取り上げ、農業に専念させた政策。太閤検地とともに武士と農民の身分を分ける「兵農分離」を進めた。"
     },
@@ -3077,7 +3077,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_ieyasu", "fig_iemitsu", "fig_yoshimune", "fig_tanuma", "fig_sadanobu", "fig_chikamatsu", "fig_basho", "fig_norinaga", "fig_hokusai", "fig_katsu"],
-      imagePath: "assets/cards/rel_edobakufu.png",
+      imagePath: "assets/rel_edobakufu.png",
       learningAxis: "260年続いた武家政権",
       description: "1603年に徳川家康が開き、徳川家光らが制度を整えた幕府。幕藩体制によって長い平和と豊かな町人文化が育まれた。"
     },
@@ -3089,7 +3089,7 @@
       era: "sengoku_edo",
       category: "event",
       linkedIds: ["fig_ieyasu"],
-      imagePath: "assets/cards/rel_sekigahara.png",
+      imagePath: "assets/rel_sekigahara.png",
       learningAxis: "1600年・天下分け目の合戦",
       description: "1600年に徳川家康の東軍と石田三成の西軍が激突した大合戦。家康の勝利によって徳川政権への道が確定した。"
     },
@@ -3101,7 +3101,7 @@
       era: "sengoku_edo",
       category: "heritage",
       linkedIds: ["fig_ieyasu", "fig_iemitsu"],
-      imagePath: "assets/cards/rel_toshogu.png",
+      imagePath: "assets/rel_toshogu.png",
       learningAxis: "家康をまつる社・家光による大改築",
       description: "徳川家康を神としてまつる神社。3代将軍・家光によって陽明門などの壮麗な建築へ大改築され、江戸幕府の威光を示した。"
     },
@@ -3113,7 +3113,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_iemitsu", "fig_hiroshige"],
-      imagePath: "assets/cards/rel_sankin.png",
+      imagePath: "assets/rel_sankin.png",
       learningAxis: "大名統制と街道・宿場の発展",
       description: "徳川家光が武家諸法度で定めた制度。全国の大名に1年おきに江戸と領地を往復させ、財力を抑える一方、街道や江戸の町が栄えた。"
     },
@@ -3125,7 +3125,7 @@
       era: "sengoku_edo",
       category: "diplomacy",
       linkedIds: ["fig_iemitsu", "fig_perry", "fig_xavier"],
-      imagePath: "assets/cards/rel_sakoku.png",
+      imagePath: "assets/rel_sakoku.png",
       learningAxis: "長崎・出島を通じた限定的外交",
       description: "徳川家光の時代に完成した対外統制策。キリスト教を禁じ、貿易をオランダ・中国などに限定した。のちにペリーの来航で転換期を迎える。"
     },
@@ -3137,7 +3137,7 @@
       era: "sengoku_edo",
       category: "politics",
       linkedIds: ["fig_iemitsu"],
-      imagePath: "assets/cards/rel_goningumi.png",
+      imagePath: "assets/rel_goningumi.png",
       learningAxis: "江戸幕府の村・町支配のしくみ",
       description: "近隣の5軒ほどを組にして年貢の納入や治安維持に連帯責任を持たせた仕組み。江戸幕府全体で整えられた村や町の支配制度。"
     },
@@ -3149,7 +3149,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_basho"],
-      imagePath: "assets/cards/rel_okunohosomichi.png",
+      imagePath: "assets/rel_okunohosomichi.png",
       learningAxis: "元禄文化・紀行文学の傑作",
       description: "松尾芭蕉が江戸から東北・北陸を経て大垣まで約2400kmを歩いた旅の記録。「月日は百代の過客にして」の名文と数々の名句を収める。"
     },
@@ -3161,7 +3161,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_basho", "fig_chikamatsu"],
-      imagePath: "assets/cards/rel_haiku.png",
+      imagePath: "assets/rel_haiku.png",
       learningAxis: "五・七・五の定型詩と季語",
       description: "季語を入れ五・七・五の17音で自然や心情を詠む短い詩。松尾芭蕉は発句（のちの俳句）を芸術性の高い文学へと高めた。"
     },
@@ -3173,7 +3173,7 @@
       era: "sengoku_edo",
       category: "tool",
       linkedIds: ["fig_basho", "fig_ino", "fig_hiroshige"],
-      imagePath: "assets/cards/rel_tabigasa.png",
+      imagePath: "assets/rel_tabigasa.png",
       learningAxis: "江戸の街道を歩く旅の道具",
       description: "日差しや雨風を防ぐ菅笠・竹笠。松尾芭蕉の句作の旅や、伊能忠敬の全国測量の旅など、自分の足で日本を歩いた人々の象徴。"
     },
@@ -3185,7 +3185,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_genpaku", "fig_noguchi"],
-      imagePath: "assets/cards/rel_kaitai.png",
+      imagePath: "assets/rel_kaitai.png",
       learningAxis: "日本初の本格的な西洋医学翻訳書",
       description: "杉田玄白・前野良沢らが1774年に出版した解剖学の翻訳書。日本の医学と西洋科学への関心を大きく広げた。"
     },
@@ -3197,7 +3197,7 @@
       era: "sengoku_edo",
       category: "event",
       linkedIds: ["fig_genpaku"],
-      imagePath: "assets/cards/rel_ryotaku.png",
+      imagePath: "assets/rel_ryotaku.png",
       learningAxis: "蘭学翻訳を導いた盟友の記録",
       description: "オランダ語の知識を活かして『ターヘル・アナトミア』の解読を中心的に担った蘭学者・前野良沢。杉田玄白らと『解体新書』を成し遂げた。"
     },
@@ -3209,7 +3209,7 @@
       era: "sengoku_edo",
       category: "thought",
       linkedIds: ["fig_genpaku", "fig_ino", "fig_yoshimune", "fig_tanuma", "fig_fukuzawa"],
-      imagePath: "assets/cards/rel_rangaku.png",
+      imagePath: "assets/rel_rangaku.png",
       learningAxis: "オランダ語を通じた西洋科学の学び",
       description: "鎖国下の日本で、長崎から入ったオランダ語の書物を通じて医学・天文学・測量術などを学んだ学問。近代化への土台となった。"
     },
@@ -3221,7 +3221,7 @@
       era: "sengoku_edo",
       category: "work",
       linkedIds: ["fig_ino"],
-      imagePath: "assets/cards/rel_inozu.png",
+      imagePath: "assets/rel_inozu.png",
       learningAxis: "大日本沿海輿地全図",
       description: "伊能忠敬と測量隊が17年かけて全国を歩き、現代の地図と比べても驚くほど正確に描き上げた日本地図。"
     },
@@ -3233,7 +3233,7 @@
       era: "sengoku_edo",
       category: "tool",
       linkedIds: ["fig_ino"],
-      imagePath: "assets/cards/rel_sokuryo.png",
+      imagePath: "assets/rel_sokuryo.png",
       learningAxis: "象限儀・方位磁針・間縄",
       description: "星の高さから緯度を測る象限儀や方位磁針、距離を測る鉄鎖など。伊能忠敬は歩測と精密な測量器具を組み合わせて日本地図を完成させた。"
     },
@@ -3246,7 +3246,7 @@
       era: "meiji",
       category: "tool",
       linkedIds: ["fig_perry", "fig_togo"],
-      imagePath: "assets/cards/rel_kurofune.png",
+      imagePath: "assets/rel_kurofune.png",
       learningAxis: "蒸気機関を備えた外国の軍艦",
       description: "ペリーが率いて浦賀沖に現れた黒い船体の蒸気軍艦。風向きに関係なく進む圧倒的な技術力が、江戸幕府と人々に大きな衝撃を与えた。"
     },
@@ -3258,7 +3258,7 @@
       era: "meiji",
       category: "diplomacy",
       linkedIds: ["fig_perry"],
-      imagePath: "assets/cards/rel_washin.png",
+      imagePath: "assets/rel_washin.png",
       learningAxis: "1854年・下田と函館の開港",
       description: "1854年に日本とアメリカが結んだ条約。下田・函館の2港を開いて薪や水を供給することを約し、200年以上続いた鎖国が終わった。"
     },
@@ -3270,7 +3270,7 @@
       era: "meiji",
       category: "diplomacy",
       linkedIds: ["fig_perry", "fig_ryoma", "fig_katsu"],
-      imagePath: "assets/cards/rel_kaikoku.png",
+      imagePath: "assets/rel_kaikoku.png",
       learningAxis: "世界との交流の始まり",
       description: "ペリーの浦賀来航をきっかけに日本が外国へ門戸を開いた転換点。ここから幕末の激動と明治維新への大きな流れが生まれた。"
     },
@@ -3282,7 +3282,7 @@
       era: "meiji",
       category: "event",
       linkedIds: ["fig_saigo", "fig_kido", "fig_ryoma"],
-      imagePath: "assets/cards/rel_saccho.png",
+      imagePath: "assets/rel_saccho.png",
       learningAxis: "1866年・薩摩と長州の協力",
       description: "坂本龍馬の仲介により、薩摩藩の西郷隆盛と長州藩の木戸孝允が結んだ同盟。倒幕運動と明治維新への大きな原動力となった。"
     },
@@ -3294,7 +3294,7 @@
       era: "meiji",
       category: "tool",
       linkedIds: ["fig_ryoma"],
-      imagePath: "assets/cards/rel_kameyama.png",
+      imagePath: "assets/rel_kameyama.png",
       learningAxis: "日本初の商社とも呼ばれる海運組織",
       description: "坂本龍馬が長崎で設立した海運・貿易結社「亀山社中」と、のちの「海援隊」。武器や物資の輸送を通じて薩長同盟を実務面で支えた。"
     },
@@ -3306,7 +3306,7 @@
       era: "meiji",
       category: "event",
       linkedIds: ["fig_ryoma", "fig_katsu"],
-      imagePath: "assets/cards/rel_taisei.png",
+      imagePath: "assets/rel_taisei.png",
       learningAxis: "1867年・江戸幕府の終焉",
       description: "1867年、15代将軍・徳川慶喜が政権を朝廷へ返上した出来事。坂本龍馬の構想も影響し、武家政権の時代が幕を閉じた。"
     },
@@ -3318,7 +3318,7 @@
       era: "meiji",
       category: "politics",
       linkedIds: ["fig_ito", "fig_meiji", "fig_itagaki", "fig_mutsu"],
-      imagePath: "assets/cards/rel_meijikenpo.png",
+      imagePath: "assets/rel_meijikenpo.png",
       learningAxis: "1889年発布・東アジア初の近代憲法",
       description: "伊藤博文を中心に起草され、1889年に明治天皇から発布された日本初の近代憲法。議会や裁判所のしくみを定め、近代国家の枠組みを整えた。"
     },
@@ -3330,7 +3330,7 @@
       era: "meiji",
       category: "politics",
       linkedIds: ["fig_ito", "fig_okuma", "fig_komura"],
-      imagePath: "assets/cards/rel_naikaku.png",
+      imagePath: "assets/rel_naikaku.png",
       learningAxis: "1885年・近代行政のしくみ",
       description: "1885年に創設された近代的な政治制度。伊藤博文が初代内閣総理大臣に就任し、のちに大隈重信も総理大臣を務めた。"
     },
@@ -3342,7 +3342,7 @@
       era: "meiji",
       category: "event",
       linkedIds: ["fig_ito", "fig_okuma", "fig_itagaki"],
-      imagePath: "assets/cards/rel_kokkai.png",
+      imagePath: "assets/rel_kokkai.png",
       learningAxis: "1890年・帝国議会の始まり",
       description: "大日本帝国憲法のもと、1890年に第1回帝国議会が開かれた出来事。選挙で選ばれた議員が国の予算や法律を議論する時代が始まった。"
     },
@@ -3354,7 +3354,7 @@
       era: "meiji",
       category: "thought",
       linkedIds: ["fig_fukuzawa", "fig_noguchi"],
-      imagePath: "assets/cards/rel_gakumon.png",
+      imagePath: "assets/rel_gakumon.png",
       learningAxis: "天は人の上に人を造らず",
       description: "福沢諭吉が「人は生まれながらに平等であり、学ぶことで道が開ける」と説いた大ベストセラー。慶應義塾での教育とともに近代日本の学びを広げた。"
     },
@@ -3366,7 +3366,7 @@
       era: "meiji",
       category: "heritage",
       linkedIds: ["fig_meiji", "fig_fukuzawa", "fig_okuma", "fig_shibusawa", "fig_noguchi"],
-      imagePath: "assets/cards/rel_bunmei.png",
+      imagePath: "assets/rel_bunmei.png",
       learningAxis: "西洋の文化と新しい暮らし",
       description: "明治時代にレンガ造りの洋館、ガス灯、鉄道、洋装など西洋の生活文化が広まった動き。福沢諭吉らの啓蒙や近代産業の発展が後押しした。"
     }
