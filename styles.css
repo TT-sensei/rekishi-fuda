@@ -6606,3 +6606,33 @@ button:disabled {
   .btn-primary-hero { min-height: 46px; }
   .mode-pill-btn { min-height: 34px; font-size: 12.5px; }
 }
+
+/* Phone portrait: bigger hand cards, compact panels */
+@media (max-width: 520px) {
+  .game-shell { gap: 6px; padding: 8px 8px 6px; }
+  .game-hud { padding: 5px 7px; gap: 5px; }
+  .hud-pill-btn { min-height: 34px; font-size: 11.5px; padding: 3px 8px; }
+  .player-plate { padding: 3px 7px; font-size: 12px; }
+  .inspector-panel { max-height: 104px; padding: 6px 9px; overflow-y: auto; font-size: 12px; }
+  .deck-stack { width: 52px; height: 52px; }
+  .hand-tray { padding: 8px 4px 6px; gap: 8px; }
+  .sticker-card { width: 122px; min-width: 122px; padding: 5px; border-radius: 13px; }
+  .sticker-title { font-size: 13px; }
+  .sticker-bottom-bar { font-size: 11px; padding: 2px 4px; }
+  .card-info-btn { width: 28px; height: 28px; font-size: 14px; }
+  .btn-action { min-height: 46px; font-size: 13.5px; padding: 8px 12px; }
+  /* Start screen fits better */
+  .title-screen { padding: 10px 10px 14px; justify-content: flex-start; }
+  .title-hero { padding: 14px 14px 16px; }
+  .title-main { font-size: 32px; }
+  .title-sub { font-size: 12.5px; line-height: 1.5; margin: 6px auto 8px; }
+  .tt-guide { font-size: 13px; }
+  .tt-face { width: 32px; height: 32px; }
+  .title-card-fan { height: 72px; margin: 2px 0 8px; }
+  .fan-card { width: 60px; height: 68px; }
+  .fan-card img { height: 46px; }
+  .title-config-box { padding: 8px 10px; gap: 6px; margin-bottom: 10px; }
+  .config-pill { min-height: 44px; font-size: 13.5px; }
+  .btn-primary-hero { min-height: 54px; font-size: 17px; }
+  .mode-pill-btn { min-height: 42px; font-size: 13px; }
+}
