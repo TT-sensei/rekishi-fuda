@@ -6571,3 +6571,38 @@ button:disabled {
 .tt-pill-soft{background:#fff;color:#8a5a2b;border:2px solid #8a5a2b}
 .tt-face{width:44px;height:44px;object-fit:contain}
 .tt-note{margin:2px auto 8px;font-size:12px;opacity:.75;text-align:center}
+
+/* Tablet start screen: fit one screen without scrolling */
+@media (min-width: 601px) and (max-height: 900px) {
+  .title-screen { padding: 10px 14px; justify-content: center; }
+  .title-hero { padding: 14px 24px 16px; max-width: 760px; }
+  .title-emblem-tag { font-size: 12px; padding: 3px 12px; margin-bottom: 4px; }
+  .title-main { font-size: clamp(32px, 4.2vw, 42px); }
+  .title-sub { font-size: 13px; line-height: 1.45; margin: 6px auto 6px; }
+  .tt-guide { margin: 4px auto 2px; font-size: 13.5px; gap: 6px; }
+  .tt-face { width: 34px; height: 34px; }
+  .tt-note { margin: 0 auto 4px; font-size: 11px; }
+  .title-card-fan { height: 78px; margin: 2px 0 8px; }
+  .fan-card { width: 66px; height: 74px; }
+  .fan-card img { height: 52px; }
+  .title-config-box { padding: 8px 12px; gap: 6px; margin-bottom: 10px; }
+  .config-pill { min-height: 36px; }
+  .title-seat-preview { padding-top: 2px; }
+  .title-cta-stack { gap: 8px; margin-bottom: 10px; }
+  .btn-primary-hero { min-height: 52px; font-size: 17px; }
+  .mode-pill-btn { min-height: 38px; padding: 6px 13px; }
+}
+@media (min-width: 601px) and (max-height: 800px) {
+  .title-hero { padding: 10px 22px 12px; }
+  .title-main { font-size: 34px; }
+  .title-sub { font-size: 12.5px; }
+  .title-card-fan { height: 64px; margin-bottom: 6px; }
+  .fan-card { width: 56px; height: 62px; }
+  .fan-card img { height: 42px; }
+  .fan-card-top { font-size: 9px; }
+  .tt-guide { font-size: 12.5px; }
+  .tt-face { width: 28px; height: 28px; }
+  .config-pill { min-height: 32px; font-size: 12.5px; }
+  .btn-primary-hero { min-height: 46px; }
+  .mode-pill-btn { min-height: 34px; font-size: 12.5px; }
+}
